@@ -1,0 +1,427 @@
+2026-02-25 11:49:57 - AUTH LOGIN: User 'admin' authenticated from IP Address '172.18.0.1'
+02/25/2026 11:50:01 - ERROR PHP DEPRECATED: file_exists(): Passing null to parameter #1 ($filename) of type string is deprecated in file: /var/www/html/cacti/lib/poller.php  on line: 137
+02/25/2026 11:50:01 - CMDPHP PHP ERROR Backtrace:  (/poller.php[731]:exec_background(), /lib/poller.php[137]:file_exists(), CactiErrorHandler())
+2026-02-25 11:50:22 - AUTH LOGIN: User 'admin' authenticated from IP Address '172.18.0.1'
+2026-02-25 11:50:23 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:23 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:23 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:23 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:23 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:23 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:23 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:50:26 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:26 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:26 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:26 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:26 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:26 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:26 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:50:27 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:27 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:27 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:27 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:27 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:27 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:27 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:50:28 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:28 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:28 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:28 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:28 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:28 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:28 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:50:30 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:30 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:30 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:30 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:30 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:30 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:30 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:50:32 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:32 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:32 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:32 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:32 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:32 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:32 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:50:36 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:36 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:36 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:36 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:36 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:36 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:36 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:50:37 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:37 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:37 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:37 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:37 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:37 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:50:37 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:51:10 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:10 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:10 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:10 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:10 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:10 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:10 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:51:13 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:13 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:13 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:13 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:13 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:13 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:13 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:51:38 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:38 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:38 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:38 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:38 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:38 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:38 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:51:39 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:39 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:39 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:39 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:39 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:39 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:39 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:51:41 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:41 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:41 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:41 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:41 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:41 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:41 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:51:44 - INSTALL: always: 产生后台进程：/usr/bin/php '/var/www/html/cacti/install/background.php' 1771991504.1939
+2026-02-25 11:51:44 - INSTALL: Checking arguments
+2026-02-25 11:51:44 - INSTALL: always: 设置PHP选项max_execution_time =0
+2026-02-25 11:51:44 - INSTALL: always: 设置PHP选项memory_limit =-1
+2026-02-25 11:51:44 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATES: always: getDefaultTemplate(): Default Device Template is ''
+2026-02-25 11:51:44 - INSTALL-TEMPLATE: always: setDefaultTemplate(): Device default template is ''
+2026-02-25 11:51:44 - INSTALL: always: 为vINSTALL启动1.2.31流程
+2026-02-25 11:51:44 - INSTALL: always: 没有找到或选择要转换的表
+2026-02-25 11:51:44 - INSTALL: always: 找到了要安装的29模板
+2026-02-25 11:51:44 - INSTALL: always: 即将导入软件包#1 'ACME.xml.gz'。
+2026-02-25 11:51:45 - INSTALL: always: 已成功在配置文件'1'下导入软件包#ACME.xml.gz '1'
+2026-02-25 11:51:45 - INSTALL: always: 即将导入软件包#2 'AKCP_Device.xml.gz'。
+2026-02-25 11:51:45 - INSTALL: always: 已成功在配置文件'2'下导入软件包#AKCP_Device.xml.gz '1'
+2026-02-25 11:51:45 - INSTALL: always: 即将导入软件包#3 'Apache_Webserver.xml.gz'。
+2026-02-25 11:51:46 - INSTALL: always: 已成功在配置文件'3'下导入软件包#Apache_Webserver.xml.gz '1'
+2026-02-25 11:51:46 - INSTALL: always: 即将导入软件包#4 'APC_InfraStruXure_InRow_CRAC.xml.gz'。
+2026-02-25 11:51:47 - INSTALL: always: 已成功在配置文件'4'下导入软件包#APC_InfraStruXure_InRow_CRAC.xml.gz '1'
+2026-02-25 11:51:47 - INSTALL: always: 即将导入软件包#5 'APC_InfraStruXure_PDU.xml.gz'。
+2026-02-25 11:51:48 - INSTALL: always: 已成功在配置文件'5'下导入软件包#APC_InfraStruXure_PDU.xml.gz '1'
+2026-02-25 11:51:48 - INSTALL: always: 即将导入软件包#6 'Aruba_Instant_AP_Cluster.xml.gz'。
+2026-02-25 11:51:48 - INSTALL: always: 已成功在配置文件'6'下导入软件包#Aruba_Instant_AP_Cluster.xml.gz '1'
+2026-02-25 11:51:48 - INSTALL: always: 即将导入软件包#7 'Aruba_OSCX_switch_6x00.xml.gz'。
+2026-02-25 11:51:49 - INSTALL: always: 已成功在配置文件'7'下导入软件包#Aruba_OSCX_switch_6x00.xml.gz '1'
+2026-02-25 11:51:49 - INSTALL: always: 即将导入软件包#8 'Aruba_Wireless_Controller.xml.gz'。
+2026-02-25 11:51:50 - INSTALL: always: 已成功在配置文件'8'下导入软件包#Aruba_Wireless_Controller.xml.gz '1'
+2026-02-25 11:51:50 - INSTALL: always: 即将导入软件包#9 'ArubaOS_switch.xml.gz'。
+2026-02-25 11:51:51 - INSTALL: always: 已成功在配置文件'9'下导入软件包#ArubaOS_switch.xml.gz '1'
+2026-02-25 11:51:51 - INSTALL: always: 即将导入软件包#10 'BayTech_PDU.xml.gz'。
+2026-02-25 11:51:56 - INSTALL: always: 已成功在配置文件'10'下导入软件包#BayTech_PDU.xml.gz '1'
+2026-02-25 11:51:56 - INSTALL: always: 即将导入软件包#11 'Cacti_Stats.xml.gz'。
+2026-02-25 11:51:58 - INSTALL: always: 已成功在配置文件'11'下导入软件包#Cacti_Stats.xml.gz '1'
+2026-02-25 11:51:58 - INSTALL: always: 即将导入软件包#12 'Cisco_Router.xml.gz'。
+2026-02-25 11:51:58 - INSTALL: always: 已成功在配置文件'12'下导入软件包#Cisco_Router.xml.gz '1'
+2026-02-25 11:51:58 - INSTALL: always: 即将导入软件包#13 'Citrix_NetScaler_VPX.xml.gz'。
+2026-02-25 11:52:03 - INSTALL: always: 已成功在配置文件'13'下导入软件包#Citrix_NetScaler_VPX.xml.gz '1'
+2026-02-25 11:52:03 - INSTALL: always: 即将导入软件包#14 'Clearpass_policy_manager.xml.gz'。
+2026-02-25 11:52:04 - INSTALL: always: 已成功在配置文件'14'下导入软件包#Clearpass_policy_manager.xml.gz '1'
+2026-02-25 11:52:04 - INSTALL: always: 即将导入软件包#15 'ESXi_Device.xml.gz'。
+2026-02-25 11:52:05 - INSTALL: always: 已成功在配置文件'15'下导入软件包#ESXi_Device.xml.gz '1'
+2026-02-25 11:52:05 - INSTALL: always: 即将导入软件包#16 'Fortigate.xml.gz'。
+2026-02-25 11:52:06 - INSTALL: always: 已成功在配置文件'16'下导入软件包#Fortigate.xml.gz '1'
+2026-02-25 11:52:06 - INSTALL: always: 即将导入软件包#17 'Generic_SNMP_Device.xml.gz'。
+2026-02-25 11:52:07 - INSTALL: always: 已成功在配置文件'17'下导入软件包#Generic_SNMP_Device.xml.gz '1'
+2026-02-25 11:52:07 - INSTALL: always: 即将导入软件包#18 'HPE_iLO.xml.gz'。
+2026-02-25 11:52:07 - INSTALL: always: 已成功在配置文件'18'下导入软件包#HPE_iLO.xml.gz '1'
+2026-02-25 11:52:07 - INSTALL: always: 即将导入软件包#19 'HPE_NimbleAlletra_storage.xml.gz'。
+2026-02-25 11:52:12 - INSTALL: always: 已成功在配置文件'19'下导入软件包#HPE_NimbleAlletra_storage.xml.gz '1'
+2026-02-25 11:52:12 - INSTALL: always: 即将导入软件包#20 'Local_Linux_Machine.xml.gz'。
+2026-02-25 11:52:12 - INSTALL: always: 已成功在配置文件'20'下导入软件包#Local_Linux_Machine.xml.gz '1'
+2026-02-25 11:52:12 - INSTALL: always: 即将导入软件包#21 'MikroTik_Device.xml.gz'。
+2026-02-25 11:52:15 - INSTALL: always: 已成功在配置文件'21'下导入软件包#MikroTik_Device.xml.gz '1'
+2026-02-25 11:52:15 - INSTALL: always: 即将导入软件包#22 'MikroTik_Switch_SWOS.xml.gz'。
+2026-02-25 11:52:16 - INSTALL: always: 已成功在配置文件'22'下导入软件包#MikroTik_Switch_SWOS.xml.gz '1'
+2026-02-25 11:52:16 - INSTALL: always: 即将导入软件包#23 'Motorola_SB6141.xml.gz'。
+2026-02-25 11:52:17 - INSTALL: always: 已成功在配置文件'23'下导入软件包#Motorola_SB6141.xml.gz '1'
+2026-02-25 11:52:17 - INSTALL: always: 即将导入软件包#24 'NetSNMP_Device.xml.gz'。
+2026-02-25 11:52:18 - INSTALL: always: 已成功在配置文件'24'下导入软件包#NetSNMP_Device.xml.gz '1'
+2026-02-25 11:52:18 - INSTALL: always: 即将导入软件包#25 'PING_Advanced_Ping.xml.gz'。
+2026-02-25 11:52:18 - INSTALL: always: 已成功在配置文件'25'下导入软件包#PING_Advanced_Ping.xml.gz '1'
+2026-02-25 11:52:18 - INSTALL: always: 即将导入软件包#26 'SNMP_Printer.xml.gz'。
+2026-02-25 11:52:19 - INSTALL: always: 已成功在配置文件'26'下导入软件包#SNMP_Printer.xml.gz '1'
+2026-02-25 11:52:19 - INSTALL: always: 即将导入软件包#27 'SNMP_UPS.xml.gz'。
+2026-02-25 11:52:20 - INSTALL: always: 已成功在配置文件'27'下导入软件包#SNMP_UPS.xml.gz '1'
+2026-02-25 11:52:20 - INSTALL: always: 即将导入软件包#28 'Synology_NAS.xml.gz'。
+2026-02-25 11:52:21 - INSTALL: always: 已成功在配置文件'28'下导入软件包#Synology_NAS.xml.gz '1'
+2026-02-25 11:52:21 - INSTALL: always: 即将导入软件包#29 'Windows_Device.xml.gz'。
+2026-02-25 11:52:22 - INSTALL: always: 已成功在配置文件'29'下导入软件包#Windows_Device.xml.gz '1'
+2026-02-25 11:52:22 - INSTALL: always: Repairing Automation Rules
+2026-02-25 11:52:22 - INSTALL: always: 设备模板'Net-SNMP Device'的映射自动化模板
+2026-02-25 11:52:22 - INSTALL: always: 设备模板'Windows Device'的映射自动化模板
+2026-02-25 11:52:22 - INSTALL: always: 设备模板'Cisco Router'的映射自动化模板
+2026-02-25 11:52:22 - INSTALL-AUTOMATION: always: 设置默认数据源配置文件5 Minute Collection (1)
+2026-02-25 11:52:22 - INSTALL: always: 更新自动化网络(1)，模式"on =>''，子网'192.168.1.0/24' =>192.168.1.0/24"
+2026-02-25 11:52:22 - INSTALL: always: 设备模板 [编辑: 20]
+2026-02-25 11:52:22 - AUTOM8 NOTE: Data Check Succeeded for - Device[1], GT[235]
+2026-02-25 11:52:22 - AUTOM8 NOTE: Graph Added - Device[1], Graph[1], DS[1]
+2026-02-25 11:52:22 - AUTOM8 NOTE: Data Check Succeeded for - Device[1], GT[236]
+2026-02-25 11:52:22 - AUTOM8 NOTE: Graph Added - Device[1], Graph[2], DS[2]
+2026-02-25 11:52:22 - AUTOM8 NOTE: Data Check Succeeded for - Device[1], GT[237]
+2026-02-25 11:52:22 - AUTOM8 NOTE: Graph Added - Device[1], Graph[3], DS[3]
+2026-02-25 11:52:22 - AUTOM8 NOTE: Data Check Succeeded for - Device[1], GT[238]
+2026-02-25 11:52:22 - AUTOM8 NOTE: Graph Added - Device[1], Graph[4], DS[4, 5]
+2026-02-25 11:52:22 - AUTOM8 NOTE: [PID: 352] create_header_node() Parent[0] Tree Item - Added - id: (1) Title: (Local )
+2026-02-25 11:52:22 - AUTOM8 NOTE: [PID: 352] create_header_node() Parent[1] Tree Item - Added - id: (2) Title: (Machine)
+2026-02-25 11:52:22 - AUTOM8 NOTE: [PID: 352] create_device_node() Device[1] Tree Item - Added - Parent[2] Id[3]
+2026-02-25 11:52:22 - INSTALL: always: 为设备创建图形
+2026-02-25 11:52:22 - INSTALL: always: 设备默认值
+2026-02-25 11:52:22 - INSTALL: always: 重建poller 缓存
+2026-02-25 11:52:22 - PCACHE NOTE: Poller Cache repopulated by cli script
+2026-02-25 11:52:22 - INSTALL: always: 重建SNMPAgent 缓存
+2026-02-25 11:52:23 - INSTALL: always: 生成RSA密钥对
+2026-02-25 11:52:23 - INSTALL: always: 已完成INSTALL针对v1.2.31的进程
+2026-02-25 11:52:23 - INSTALL-SYNC: always: Found 0 poller(s) to sync
+2026-02-25 11:52:23 - INSTALL-SYNC: always: 尝试同步时未找到数据采集器
+2026-02-25 11:52:23 - INSTALL: always: 安装在 2026-02-25 03:51:44 开始,在 2026-02-25 03:52:23 完成
+2026-02-25 11:53:13 - AUTH LOGIN: User 'admin' authenticated from IP Address '172.18.0.1'
+02/25/2026 11:55:00 - POLLER: Poller[1] PID[96] Maximum runtime of 298 seconds exceeded. Exiting.
+02/25/2026 11:55:00 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+02/25/2026 11:55:00 - SYSTEM STATS: Time:298.4698 Method:cmd.php Processes:1 Threads:1 Hosts:0 HostsPerProcess:0 DataSources:0 RRDsProcessed:0
+2026-02-25 11:55:00 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 11:55:00 - AUTOM8 [PID: 559] WARNING: The Network ID: 1 is disabled.  You must use the 'force' option to force it's execution.
+2026-02-25 11:55:07 - SYSTEM STATS: Time:0.2257 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:5 RRDsProcessed:5
+2026-02-25 11:55:07 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 12:00:07 - SYSTEM STATS: Time:1.2334 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:13 RRDsProcessed:9
+2026-02-25 12:00:08 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 12:01:11 - AUTOM8 NOTE: Data Check Succeeded for - Device[2], GT[296]
+2026-02-25 12:01:11 - AUTOM8 NOTE: Graph Added - Device[2], Graph[9], DS[10]
+2026-02-25 12:05:07 - SYSTEM STATS: Time:1.2181 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 12:05:07 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 12:10:05 - SYSTEM STATS: Time:1.2135 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 12:10:05 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 12:15:06 - POLLER: Poller[1] PID[2743] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 302 seconds have passed since the last poll!
+2026-02-25 12:15:06 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 12:15:07 - SYSTEM STATS: Time:1.2182 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 12:15:17 - SYSTEM STATS: Time:1.2117 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:15:29 - SYSTEM STATS: Time:1.2091 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:15:39 - SYSTEM STATS: Time:1.2084 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:15:49 - SYSTEM STATS: Time:1.2125 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:16:02 - SYSTEM STATS: Time:1.2104 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:16:02 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 12:20:06 - POLLER: Poller[1] PID[3300] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 300.9 seconds have passed since the last poll!
+2026-02-25 12:20:06 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 12:20:08 - SYSTEM STATS: Time:1.2129 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:2 RRDsProcessed:1
+2026-02-25 12:20:18 - SYSTEM STATS: Time:1.2097 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:20:28 - SYSTEM STATS: Time:1.2084 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:20:40 - SYSTEM STATS: Time:1.2108 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:20:50 - SYSTEM STATS: Time:1.2088 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:21:00 - SYSTEM STATS: Time:1.2105 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:21:01 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 12:25:03 - POLLER: Poller[1] PID[3805] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 297.7 seconds have passed since the last poll!
+2026-02-25 12:25:03 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 12:25:04 - SYSTEM STATS: Time:1.2105 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:25:17 - SYSTEM STATS: Time:1.2093 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:25:27 - SYSTEM STATS: Time:1.2093 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:25:37 - SYSTEM STATS: Time:1.2130 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:25:49 - SYSTEM STATS: Time:3.4951 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:25:57 - SYSTEM STATS: Time:1.2092 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:25:57 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 12:30:03 - POLLER: Poller[1] PID[4567] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 300.4 seconds have passed since the last poll!
+2026-02-25 12:30:03 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 12:30:04 - SYSTEM STATS: Time:1.2107 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:30:16 - SYSTEM STATS: Time:1.2094 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:30:26 - SYSTEM STATS: Time:1.2096 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:30:36 - SYSTEM STATS: Time:1.2083 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:30:48 - SYSTEM STATS: Time:1.2090 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:30:58 - SYSTEM STATS: Time:1.2124 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:30:58 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 12:35:06 - POLLER: Poller[1] PID[4985] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 303.8 seconds have passed since the last poll!
+2026-02-25 12:35:06 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 12:35:08 - SYSTEM STATS: Time:1.2101 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:35:18 - SYSTEM STATS: Time:1.2102 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:35:30 - SYSTEM STATS: Time:1.2091 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:35:40 - SYSTEM STATS: Time:1.2096 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:35:50 - SYSTEM STATS: Time:1.2083 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:36:03 - SYSTEM STATS: Time:1.2104 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:12 RRDsProcessed:0
+2026-02-25 12:36:03 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 12:40:04 - POLLER: Poller[1] PID[5365] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 298.7 seconds have passed since the last poll!
+2026-02-25 12:40:04 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 12:40:05 - SYSTEM STATS: Time:1.2146 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:12 RRDsProcessed:9
+2026-02-25 12:40:15 - SYSTEM STATS: Time:1.2089 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:40:25 - SYSTEM STATS: Time:1.2078 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:40:39 - SYSTEM STATS: Time:1.2084 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:40:49 - SYSTEM STATS: Time:1.2111 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:40:59 - SYSTEM STATS: Time:1.2085 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:2 RRDsProcessed:0
+2026-02-25 12:41:00 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 12:45:08 - POLLER: Poller[1] PID[5776] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 304.4 seconds have passed since the last poll!
+2026-02-25 12:45:08 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 12:45:09 - SYSTEM STATS: Time:1.2113 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:2 RRDsProcessed:1
+2026-02-25 12:45:19 - SYSTEM STATS: Time:1.2093 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:45:32 - SYSTEM STATS: Time:4.0178 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:45:39 - SYSTEM STATS: Time:1.2114 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:45:49 - SYSTEM STATS: Time:1.2097 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:45:59 - SYSTEM STATS: Time:1.2082 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:45:59 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 12:50:06 - POLLER: Poller[1] PID[6159] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 299 seconds have passed since the last poll!
+2026-02-25 12:50:06 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 12:50:08 - SYSTEM STATS: Time:1.2105 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:50:18 - SYSTEM STATS: Time:1.2091 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:50:30 - SYSTEM STATS: Time:1.2119 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:50:40 - SYSTEM STATS: Time:1.2086 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:50:50 - SYSTEM STATS: Time:1.2085 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:51:03 - SYSTEM STATS: Time:3.9513 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:51:03 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 12:55:04 - POLLER: Poller[1] PID[6550] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 298.6 seconds have passed since the last poll!
+2026-02-25 12:55:04 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 12:55:08 - SYSTEM STATS: Time:3.6153 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:55:15 - SYSTEM STATS: Time:1.2082 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:55:25 - SYSTEM STATS: Time:1.2092 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:55:35 - SYSTEM STATS: Time:1.2098 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:55:48 - SYSTEM STATS: Time:1.2087 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:55:58 - SYSTEM STATS: Time:1.2103 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 12:55:58 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 13:00:07 - POLLER: Poller[1] PID[6937] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 303.7 seconds have passed since the last poll!
+2026-02-25 13:00:07 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 13:00:08 - SYSTEM STATS: Time:1.2117 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:00:18 - SYSTEM STATS: Time:1.2091 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:00:28 - SYSTEM STATS: Time:1.2090 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:00:41 - SYSTEM STATS: Time:1.2096 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:00:51 - SYSTEM STATS: Time:1.2103 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:01:01 - SYSTEM STATS: Time:1.2085 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:12 RRDsProcessed:0
+2026-02-25 13:01:01 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 13:05:07 - POLLER: Poller[1] PID[7326] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 300.8 seconds have passed since the last poll!
+2026-02-25 13:05:07 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 13:05:09 - SYSTEM STATS: Time:1.2145 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:12 RRDsProcessed:9
+2026-02-25 13:05:18 - SYSTEM STATS: Time:1.2120 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:05:28 - SYSTEM STATS: Time:1.2093 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:05:41 - SYSTEM STATS: Time:1.2116 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:05:51 - SYSTEM STATS: Time:1.2081 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:06:01 - SYSTEM STATS: Time:1.2082 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:2 RRDsProcessed:0
+2026-02-25 13:06:02 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 13:10:04 - POLLER: Poller[1] PID[7745] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 297.2 seconds have passed since the last poll!
+2026-02-25 13:10:04 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 13:10:08 - SYSTEM STATS: Time:3.8146 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:2 RRDsProcessed:1
+2026-02-25 13:10:15 - SYSTEM STATS: Time:1.2098 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:10:25 - SYSTEM STATS: Time:1.2149 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:10:35 - SYSTEM STATS: Time:1.2089 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:10:47 - SYSTEM STATS: Time:1.2089 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:10:57 - SYSTEM STATS: Time:1.2092 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:10:57 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 13:15:08 - POLLER: Poller[1] PID[8133] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 304.7 seconds have passed since the last poll!
+2026-02-25 13:15:08 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 13:15:09 - SYSTEM STATS: Time:1.2093 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:15:19 - SYSTEM STATS: Time:1.2105 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:15:29 - SYSTEM STATS: Time:1.2084 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:15:42 - SYSTEM STATS: Time:1.2088 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:15:52 - SYSTEM STATS: Time:1.2091 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:16:02 - SYSTEM STATS: Time:1.2089 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:16:03 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 13:20:07 - POLLER: Poller[1] PID[8518] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 299.9 seconds have passed since the last poll!
+2026-02-25 13:20:07 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 13:20:09 - SYSTEM STATS: Time:1.2103 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:20:19 - SYSTEM STATS: Time:1.2093 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:20:29 - SYSTEM STATS: Time:1.2085 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:20:41 - SYSTEM STATS: Time:1.2112 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:20:51 - SYSTEM STATS: Time:1.2086 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:21:01 - SYSTEM STATS: Time:1.2083 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:21:02 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 13:25:08 - POLLER: Poller[1] PID[8908] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 301.5 seconds have passed since the last poll!
+2026-02-25 13:25:08 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 13:25:09 - SYSTEM STATS: Time:1.2382 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:25:19 - SYSTEM STATS: Time:1.2092 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:25:29 - SYSTEM STATS: Time:1.2110 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:25:42 - SYSTEM STATS: Time:1.2092 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:25:52 - SYSTEM STATS: Time:1.2086 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:26:02 - SYSTEM STATS: Time:1.2087 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:12 RRDsProcessed:0
+2026-02-25 13:26:02 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 13:30:04 - POLLER: Poller[1] PID[9289] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 296.5 seconds have passed since the last poll!
+2026-02-25 13:30:04 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 13:30:05 - SYSTEM STATS: Time:1.2151 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:12 RRDsProcessed:9
+2026-02-25 13:30:15 - SYSTEM STATS: Time:1.2091 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:30:25 - SYSTEM STATS: Time:1.2191 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:30:38 - SYSTEM STATS: Time:1.2101 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:30:48 - SYSTEM STATS: Time:1.2101 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:30:58 - SYSTEM STATS: Time:1.2107 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:2 RRDsProcessed:0
+2026-02-25 13:30:58 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 13:35:06 - POLLER: Poller[1] PID[10137] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 302.9 seconds have passed since the last poll!
+2026-02-25 13:35:06 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 13:35:08 - SYSTEM STATS: Time:1.2119 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:4 RRDsProcessed:2
+2026-02-25 13:35:18 - SYSTEM STATS: Time:1.2095 Method:spine Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:35:27 - SYSTEM STATS: Time:0.2082 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:35:39 - SYSTEM STATS: Time:0.2072 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:35:49 - SYSTEM STATS: Time:0.2077 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:35:59 - SYSTEM STATS: Time:0.2094 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:35:59 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 13:40:04 - POLLER: Poller[1] PID[12142] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 298.1 seconds have passed since the last poll!
+2026-02-25 13:40:04 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 13:40:04 - SYSTEM STATS: Time:0.2087 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:40:16 - SYSTEM STATS: Time:0.2095 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:40:26 - SYSTEM STATS: Time:0.2082 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:40:36 - SYSTEM STATS: Time:0.2113 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:40:49 - SYSTEM STATS: Time:0.2099 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:40:59 - SYSTEM STATS: Time:0.2082 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:40:59 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 13:45:06 - POLLER: Poller[1] PID[13059] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 302.5 seconds have passed since the last poll!
+2026-02-25 13:45:06 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 13:45:06 - SYSTEM STATS: Time:0.2092 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:45:19 - SYSTEM STATS: Time:0.2095 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:45:29 - SYSTEM STATS: Time:0.2068 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:45:39 - SYSTEM STATS: Time:0.2079 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:45:49 - SYSTEM STATS: Time:0.2090 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:45:59 - SYSTEM STATS: Time:0.2080 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:45:59 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 13:50:04 - POLLER: Poller[1] PID[13983] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '10' seconds, with a maximum of a '60' second Cactid/Cron, but 298.3 seconds have passed since the last poll!
+2026-02-25 13:50:04 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 13:50:04 - SYSTEM STATS: Time:0.2098 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:50:17 - SYSTEM STATS: Time:0.2079 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:50:27 - SYSTEM STATS: Time:0.2073 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:50:37 - SYSTEM STATS: Time:0.2079 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:50:47 - SYSTEM STATS: Time:0.2081 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:0 RRDsProcessed:0
+2026-02-25 13:50:57 - SYSTEM STATS: Time:0.2109 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:10 RRDsProcessed:0
+2026-02-25 13:50:57 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 13:55:06 - SYSTEM STATS: Time:1.2184 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 13:55:06 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 14:06:54 - AUTH LOGIN: User 'admin' Authenticated via Authentication Cookie
+2026-02-25 14:07:03 - AUTH LOGIN: User 'admin' Authenticated via Authentication Cookie
+2026-02-25 14:09:09 - CMDPHP Validation Error, Variable:id, Value:plugin_mactrack-4.8, Source: 172.18.0.1, Request: {"mode":"install","id":"plugin_mactrack-4.8"} Backtrace:  (/plugins.php[64]:get_filter_request_var(), /lib/html_utility.php[497]:die_html_input_error(), /lib/html_validate.php[64]:cacti_debug_backtrace())
+2026-02-25 14:09:33 - CMDPHP Validation Error, Variable:id, Value:plugin_mactrack-4.8, Source: 172.18.0.1, Request: {"mode":"install","id":"plugin_mactrack-4.8"} Backtrace:  (/plugins.php[64]:get_filter_request_var(), /lib/html_utility.php[497]:die_html_input_error(), /lib/html_validate.php[64]:cacti_debug_backtrace())
+2026-02-25 14:10:04 - POLLER: Poller[1] PID[513] WARNING: Cactid/Cron is out of sync with the Poller Interval!  The Poller Interval is '300' seconds, with a maximum of a '300' second Cactid/Cron, but 899.2 seconds have passed since the last poll!
+2026-02-25 14:10:04 - SYSTEM WARNING: Primary Admin account notifications disabled!  Unable to send administrative Email.
+2026-02-25 14:10:05 - SYSTEM STATS: Time:1.2144 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 14:10:05 - SYSTEM MAINT STATS: Time:0.01
+2026-02-25 14:10:43 - CMDPHP Validation Error, Variable:id, Value:plugin_mactrack-4.8, Source: 172.18.0.1, Request: {"mode":"install","id":"plugin_mactrack-4.8"} Backtrace:  (/plugins.php[64]:get_filter_request_var(), /lib/html_utility.php[497]:die_html_input_error(), /lib/html_validate.php[64]:cacti_debug_backtrace())
+2026-02-25 14:15:07 - SYSTEM STATS: Time:1.2178 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 14:15:07 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 14:20:05 - SYSTEM STATS: Time:1.2130 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 14:20:05 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 14:25:05 - SYSTEM STATS: Time:1.2147 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 14:25:05 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 14:30:02 - SYSTEM STATS: Time:1.2164 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 14:30:02 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 14:35:02 - SYSTEM STATS: Time:1.2186 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 14:35:02 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 14:40:02 - SYSTEM STATS: Time:1.2156 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 14:40:02 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 14:45:02 - SYSTEM STATS: Time:1.2173 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 14:45:02 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 14:50:02 - SYSTEM STATS: Time:1.2162 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 14:50:02 - SYSTEM MAINT STATS: Time:0.00
+2026-02-25 14:55:02 - SYSTEM STATS: Time:1.2145 Method:cmd.php Processes:1 Threads:1 Hosts:2 HostsPerProcess:2 DataSources:14 RRDsProcessed:10
+2026-02-25 14:55:02 - SYSTEM MAINT STATS: Time:0.00

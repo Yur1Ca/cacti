@@ -1,0 +1,2984 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: developers@cacti.net\n"
+"POT-Creation-Date: 2024-04-20 17:08-0400\n"
+"PO-Revision-Date: 2024-04-20 17:40-0400\n"
+"Last-Translator: Anton Zhuravlev <baka109g@gmail.com>\n"
+"Language-Team: Russian <http://translate.cacti.net/projects/cacti/mactrack/ru/>\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Poedit 3.4.2\n"
+
+#: lib/mactrack_functions.php:37 mactrack_utilities.php:240
+#: mactrack_view_dot1x.php:490 mactrack_view_dot1x.php:617
+msgid "Idle"
+msgstr "Неактивно"
+
+#: lib/mactrack_functions.php:38 mactrack_utilities.php:240
+#: mactrack_utilities.php:320 mactrack_view_dot1x.php:489
+#: mactrack_view_dot1x.php:618
+msgid "Running"
+msgstr "В процессе"
+
+#: lib/mactrack_functions.php:39
+msgid "No method"
+msgstr "Метод"
+
+#: lib/mactrack_functions.php:40 mactrack_view_dot1x.php:486
+#: mactrack_view_dot1x.php:620
+msgid "Authentication Success"
+msgstr "Успех аутентификации"
+
+#: lib/mactrack_functions.php:41 mactrack_view_dot1x.php:488
+#: mactrack_view_dot1x.php:621
+msgid "Authentication Failed"
+msgstr "Аутентификация неудачна"
+
+#: lib/mactrack_functions.php:42 mactrack_view_dot1x.php:485
+#: mactrack_view_dot1x.php:622
+msgid "Authorization Success"
+msgstr "Успех авторизации"
+
+#: lib/mactrack_functions.php:43 mactrack_view_dot1x.php:487
+#: mactrack_view_dot1x.php:623
+msgid "Authorization Failed"
+msgstr "Авторизация не удалась"
+
+#: lib/mactrack_functions.php:2458
+msgid "Device Tracking OUI Database Import Results"
+msgstr "Результаты импорта в базу данных OUI для отслеживания устройств"
+
+#: lib/mactrack_functions.php:2459
+msgid "Getting OUI Database from IEEE"
+msgstr "Получение базы данных OUI из IEEE"
+
+#: lib/mactrack_functions.php:2461
+msgid "Getting OUI Database from the IEEE"
+msgstr "Получение базы данных OUI из IEEE"
+
+#: lib/mactrack_functions.php:2469
+msgid "OUI Database Download from IEEE Complete"
+msgstr "Загрузка базы данных OUI из IEEE Завершено"
+
+#: lib/mactrack_functions.php:2471
+msgid "OUI Database Download from IEEE FAILED"
+msgstr "Загрузка базы данных OUI из IEEE FAILED"
+
+#: lib/mactrack_functions.php:2558
+#, php-format
+msgid "There were '%d' Entries Added/Updated in the database."
+msgstr "В базу данных были добавлены/обновлены записи '%d'."
+
+#: lib/mactrack_functions.php:2560
+#, php-format
+msgid "There were '%d' Records Removed from the database."
+msgstr "Были удалены из базы данных записи '%d'."
+
+#: lib/mactrack_functions.php:2582
+msgid "atifIndexes data collection complete"
+msgstr "завершение сбора данных в сборнике документов"
+
+#: lib/mactrack_functions.php:2600
+msgid "atPhysAddress data collection complete"
+msgstr "AtPhysAddress Data Collection Завершен сбор данных по адресу"
+
+#: lib/mactrack_functions.php:2608
+msgid "atNetAddress data collection complete"
+msgstr "atNetAddress data collection all"
+
+#: lib/mactrack_functions.php:2621
+msgid "atEntries assembly complete."
+msgstr "сборка на входе завершена."
+
+#: lib/mactrack_functions.php:2652
+#, php-format
+msgid "HOST: %s, IP address information collection complete"
+msgstr "HOST: %s, сбор информации об IP-адресах завершен"
+
+#: lib/mactrack_functions.php:2669 lib/mactrack_functions.php:3166
+msgid "Rescan Device"
+msgstr "Повторное сканирование устройства"
+
+#: lib/mactrack_functions.php:2692
+msgid "View Non Interface Graphs"
+msgstr "Просмотр интерфейсов"
+
+#: lib/mactrack_functions.php:2694
+msgid "No Non Interface Graphs in Cacti"
+msgstr "Никаких неинтерфейсных графиков в Cacti"
+
+#: lib/mactrack_functions.php:2711
+msgid "View Interface Graphs"
+msgstr "Просмотр интерфейсов"
+
+#: lib/mactrack_functions.php:2713
+msgid "No Interface Graphs in Cacti"
+msgstr "Просмотр интерфейсов"
+
+#: lib/mactrack_functions.php:2730 lib/mactrack_functions.php:2733
+msgid "Since Restart"
+msgstr "С момента перезапуска"
+
+#: lib/mactrack_functions.php:2772 mactrack_devices.php:1245
+#: mactrack_view_devices.php:512
+msgid "Down"
+msgstr "Выкл"
+
+#: lib/mactrack_functions.php:2772 mactrack_devices.php:1243
+#: mactrack_view_devices.php:510
+msgid "Up"
+msgstr "Вкл"
+
+#: lib/mactrack_functions.php:2808
+msgid "Data"
+msgstr "Данные"
+
+#: lib/mactrack_functions.php:2808
+msgid "Voice"
+msgstr "Голос"
+
+#: lib/mactrack_functions.php:2860
+#, php-format
+msgid "Device Rescan '%s'"
+msgstr "Повторное сканирование устройства '%s'"
+
+#: lib/mactrack_functions.php:2900
+#, php-format
+msgid "Site scan '%s'"
+msgstr "Сканирование сайта '%s'."
+
+#: lib/mactrack_functions.php:2937
+#, php-format
+msgid "Device Enable '%s'"
+msgstr "Включение устройства '%s'"
+
+#: lib/mactrack_functions.php:2969
+#, php-format
+msgid "Device Disable '%d'"
+msgstr "Устройство Отключить '%d'."
+
+#: lib/mactrack_functions.php:3085 lib/mactrack_functions.php:3117
+#: lib/mactrack_functions.php:3118 lib/mactrack_functions.php:3180
+#: lib/mactrack_functions.php:3181 lib/mactrack_functions.php:3182
+#: lib/mactrack_functions.php:3183 lib/mactrack_functions.php:3184
+#: mactrack_device_types.php:982 mactrack_device_types.php:989
+#: mactrack_device_types.php:996 mactrack_macwatch.php:355
+#: mactrack_macwatch.php:356 mactrack_snmp.php:457 mactrack_snmp.php:462
+#: mactrack_snmp.php:463 mactrack_snmp.php:464 mactrack_utilities.php:248
+#: mactrack_utilities.php:250 mactrack_utilities.php:252
+#: mactrack_view_arp.php:439 mactrack_view_devices.php:376
+#: mactrack_view_dot1x.php:522 mactrack_view_interfaces.php:532
+#: mactrack_view_macs.php:1053 mactrack_view_sites.php:414
+#: mactrack_view_sites.php:415 mactrack_view_sites.php:416
+#: mactrack_view_sites.php:417 mactrack_view_sites.php:418 setup.php:344
+msgid "N/A"
+msgstr "Н/Д"
+
+#: lib/mactrack_functions.php:3087 setup.php:881
+#, php-format
+msgid "%d Minutes"
+msgstr "%d Минут"
+
+#: lib/mactrack_functions.php:3091
+#, php-format
+msgid "%d Hours"
+msgstr "%d Часа(ов)"
+
+#: lib/mactrack_functions.php:3095 setup.php:941 setup.php:942 setup.php:943
+#: setup.php:944 setup.php:945
+#, php-format
+msgid "%d Days"
+msgstr "%d Дня(ей)"
+
+#: lib/mactrack_functions.php:3098
+#, php-format
+msgid "%d Weeks"
+msgstr "%d Недели"
+
+#: lib/mactrack_functions.php:3116
+msgid "Not Recorded"
+msgstr "Не записано"
+
+#: lib/mactrack_functions.php:3136
+#, php-format
+msgid "Status: Running, Processes: %d, Progress: %s, LastRuntime: %2.1f"
+msgstr "Статус: Работает, Процессы: %d, Прогресс: %s, LastRuntime: %f"
+
+#: lib/mactrack_functions.php:3138
+#, php-format
+msgid "Status: Idle, LastRuntime: %2.1f seconds, Processes: %d processes, Devices: %d, Next Run Time: %s"
+msgstr "Статус: Холостой ход, LastRuntime: %f секунд, Процессы: %d процессов, Устройства: %d, Следующее время работы: %s"
+
+#: lib/mactrack_functions.php:3140 mactrack_device_types.php:959
+#: mactrack_devices.php:1244 mactrack_utilities.php:240
+#: mactrack_utilities.php:266 mactrack_view_devices.php:511 setup.php:927
+#: setup.php:954 setup.php:1097
+msgid "Disabled"
+msgstr "Выключен"
+
+#: lib/mactrack_functions.php:3146
+#, php-format
+msgid "Scanning Rate: Every %s"
+msgstr "Частота сканирования: каждые %s"
+
+#: lib/mactrack_functions.php:3161 mactrack_view_devices.php:373
+#: mactrack_view_sites.php:310 mactrack_view_sites.php:404
+msgid "View Interfaces"
+msgstr "Просмотр интерфейсов"
+
+#: lib/mactrack_functions.php:3179 mactrack_devices.php:1197
+#: mactrack_view_devices.php:468
+msgid "Not Detected"
+msgstr "Не обнаружено"
+
+#: lib/mactrack_functions.php:3233 lib/mactrack_functions.php:3294
+#: mactrack_sites.php:460 mactrack_sites.php:540 mactrack_view_sites.php:285
+#: setup.php:548 setup.php:966
+msgid "Sites"
+msgstr "Узлы"
+
+#: lib/mactrack_functions.php:3234 mactrack_device_types.php:952
+#: mactrack_devices.php:1105 mactrack_devices.php:1252 mactrack_sites.php:427
+#: mactrack_utilities.php:280 mactrack_view_devices.php:325
+#: mactrack_view_devices.php:519 mactrack_view_sites.php:252 setup.php:549
+#: setup.php:967
+msgid "Devices"
+msgstr "Устройства"
+
+#: lib/mactrack_functions.php:3235
+msgid "IP Ranges"
+msgstr "Диапазоны IP-адресов"
+
+#: lib/mactrack_functions.php:3236
+msgid "IP Address"
+msgstr "IP адрес"
+
+#: lib/mactrack_functions.php:3237 setup.php:1489
+msgid "MAC Address"
+msgstr "MAC-адрес"
+
+#: lib/mactrack_functions.php:3238 mactrack_view_interfaces.php:291
+#: mactrack_view_interfaces.php:607 setup.php:552
+msgid "Interfaces"
+msgstr "Интерфейс"
+
+#: lib/mactrack_functions.php:3239
+msgid "Dot1x"
+msgstr "Dot1x"
+
+#: lib/mactrack_functions.php:3240 mactrack_view_graphs.php:153
+msgid "Graphs"
+msgstr "Графики"
+
+#: lib/mactrack_functions.php:3274 mactrack_device_types.php:469
+#: mactrack_devices.php:1246 mactrack_view_devices.php:513 setup.php:902
+msgid "Unknown"
+msgstr "Неизвестно"
+
+#: lib/mactrack_functions.php:3288 mactrack_device_types.php:1031
+#: mactrack_devices.php:1146 mactrack_macauth.php:370 mactrack_macwatch.php:387
+#: mactrack_snmp.php:600 mactrack_vendormacs.php:199 mactrack_view_arp.php:429
+#: mactrack_view_devices.php:418 mactrack_view_dot1x.php:512
+#: mactrack_view_interfaces.php:625 mactrack_view_macs.php:1043
+msgid "Search"
+msgstr "Поиск"
+
+#: lib/mactrack_functions.php:3298 mactrack_device_types.php:1041
+#: mactrack_devices.php:1256 mactrack_macauth.php:380 mactrack_macwatch.php:397
+#: mactrack_snmp.php:610 mactrack_vendormacs.php:209
+#: mactrack_view_devices.php:523 mactrack_view_ips.php:318 setup.php:914
+msgid "Default"
+msgstr "Стандартно"
+
+#: lib/mactrack_functions.php:3312
+msgid "Show Device Details"
+msgstr "Показать сведения об устройстве"
+
+#: lib/mactrack_functions.php:3315 mactrack_device_types.php:1053
+#: mactrack_devices.php:1170 mactrack_macauth.php:392 mactrack_macwatch.php:409
+#: mactrack_snmp.php:624 mactrack_vendormacs.php:221 mactrack_view_arp.php:493
+#: mactrack_view_devices.php:442 mactrack_view_dot1x.php:585
+#: mactrack_view_interfaces.php:542 mactrack_view_macs.php:1107
+msgid "Go"
+msgstr "Перейти"
+
+#: lib/mactrack_functions.php:3318 mactrack_device_types.php:1054
+#: mactrack_devices.php:1171 mactrack_macauth.php:393 mactrack_macwatch.php:410
+#: mactrack_snmp.php:625 mactrack_vendormacs.php:222 mactrack_view_arp.php:494
+#: mactrack_view_devices.php:443 mactrack_view_dot1x.php:586
+#: mactrack_view_interfaces.php:543 mactrack_view_ips.php:331
+#: mactrack_view_macs.php:1108
+msgid "Clear"
+msgstr "Очистить"
+
+#: lib/mactrack_functions.php:3321 mactrack_device_types.php:1057
+#: mactrack_devices.php:1173 mactrack_vendormacs.php:223
+#: mactrack_view_arp.php:495 mactrack_view_devices.php:444
+#: mactrack_view_dot1x.php:587 mactrack_view_interfaces.php:544
+#: mactrack_view_ips.php:330 mactrack_view_macs.php:1109
+msgid "Export"
+msgstr "Экспорт"
+
+#: lib/mactrack_functions.php:3330 mactrack_devices.php:1152
+#: mactrack_view_arp.php:435 mactrack_view_devices.php:424
+#: mactrack_view_dot1x.php:518 mactrack_view_interfaces.php:494
+#: mactrack_view_ips.php:298 mactrack_view_macs.php:1049
+msgid "Site"
+msgstr "Узел"
+
+#: lib/mactrack_functions.php:3334 lib/mactrack_functions.php:3350
+#: mactrack_devices.php:1185 mactrack_devices.php:1196
+#: mactrack_devices.php:1242 mactrack_view_devices.php:456
+#: mactrack_view_devices.php:467 mactrack_view_devices.php:509
+#: mactrack_view_ips.php:302
+msgid "Any"
+msgstr "Любой"
+
+#: lib/mactrack_functions.php:3346 mactrack_devices.php:1192
+#: mactrack_view_devices.php:463
+msgid "SubType"
+msgstr "Подтип"
+
+#: mactrack_actions.php:215
+#, php-format
+msgid "Device Tracking Device: (%s) successfully updated"
+msgstr "Устройство слежения за устройствами: (%s) успешное обновление"
+
+#: mactrack_actions.php:228
+msgid "Import into Device Tracking Database"
+msgstr "Импорт в базу данных отслеживания устройств"
+
+#: mactrack_actions.php:241
+msgid "Click 'Continue' to import the following Device to Device Tracking?  Please specify additional Device Tracking device options as given below."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы импортировать следующее устройство в систему отслеживания устройств?  Пожалуйста, укажите дополнительные параметры устройства слежения за устройством, как показано ниже."
+
+#: mactrack_actions.php:265
+msgid "We will use these devices SNMP options for the Device Tracking device as well."
+msgstr "Мы также будем использовать опции SNMP этих устройств для устройства слежения за устройствами."
+
+#: mactrack_device_types.php:38
+msgid "Not Applicable - Router"
+msgstr "Не применимо - Маршрутизатор"
+
+#: mactrack_device_types.php:51
+msgid "Not Applicable - Switch/Hub"
+msgstr "Не применимо - Переключатель/хаб"
+
+#: mactrack_device_types.php:70 mactrack_devices.php:32 mactrack_macauth.php:30
+#: mactrack_macwatch.php:30 mactrack_sites.php:32 mactrack_snmp.php:31
+#: mactrack_view_macs.php:38
+msgid "Delete"
+msgstr "Удалить"
+
+#: mactrack_device_types.php:71 mactrack_snmp.php:32
+msgid "Duplicate"
+msgstr "Дублировать"
+
+#: mactrack_device_types.php:214 mactrack_device_types.php:215
+msgid "--dup--"
+msgstr "-дап..."
+
+#: mactrack_device_types.php:286
+msgid "You must select at least one device type."
+msgstr "Необходимо выбрать хотя бы один тип устройства."
+
+#: mactrack_device_types.php:289 mactrack_devices.php:259
+#: mactrack_macauth.php:135 mactrack_macwatch.php:138 mactrack_sites.php:149
+#: mactrack_snmp.php:250 mactrack_view_macs.php:183 mactrack_view_macs.php:266
+msgid "Continue"
+msgstr "Продолжить"
+
+#: mactrack_device_types.php:294
+msgid "Click 'Continue' to delete the following Device Type(s)."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы удалить следующие типы устройств."
+
+#: mactrack_device_types.php:301
+msgid "Click 'Continue' to duplicate the following Device Type(s). You may optionally change the description for the new device types.  Otherwise, do not change value below and the original name will be replicated with a new suffix."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы дублировать следующие типы устройств. Описание новых типов устройств можно дополнительно изменить.  В противном случае, не меняйте значение ниже, и первоначальное имя будет реплицироваться с новым суффиксом."
+
+#: mactrack_device_types.php:303
+msgid "<description> (1)"
+msgstr "<описание> (1)"
+
+#: mactrack_device_types.php:303
+msgid "Device Type Prefix:"
+msgstr "Префикс типа устройства:"
+
+#: mactrack_device_types.php:314 mactrack_devices.php:364
+#: mactrack_macauth.php:152 mactrack_macwatch.php:155 mactrack_sites.php:157
+#: mactrack_snmp.php:275 mactrack_view_macs.php:191 mactrack_view_macs.php:283
+msgid "Cancel"
+msgstr "Отмена"
+
+#: mactrack_device_types.php:315 mactrack_devices.php:365
+#: mactrack_macauth.php:153 mactrack_macwatch.php:156 mactrack_sites.php:158
+#: mactrack_snmp.php:275 mactrack_view_macs.php:192 mactrack_view_macs.php:284
+msgid "Return"
+msgstr "Вернуть"
+
+#: mactrack_device_types.php:455
+msgid "New Type"
+msgstr "Новый тип"
+
+#: mactrack_device_types.php:457
+msgid "Cisco"
+msgstr "Сиско"
+
+#: mactrack_device_types.php:482
+#, php-format
+msgid "There were %d Device Types Added!"
+msgstr "Были добавлены типы устройств %d!"
+
+#: mactrack_device_types.php:484
+msgid "No New Device Types Found!"
+msgstr "Новых типов устройств не найдено!"
+
+#: mactrack_device_types.php:494 mactrack_devices.php:496
+msgid "Import Results"
+msgstr "Импорт Результатов"
+
+#: mactrack_device_types.php:496 mactrack_devices.php:498
+msgid "Cacti has imported the following items:"
+msgstr "Cacti импортировал следующие элементы:"
+
+#: mactrack_device_types.php:507
+msgid "Import Device Tracking Device Types"
+msgstr "Импорт Типы устройств слежения за устройствами импорт"
+
+#: mactrack_device_types.php:510
+msgid "Import Device Types from Local File"
+msgstr "Импорт типов устройств из локального файла"
+
+#: mactrack_device_types.php:511
+msgid "Please specify the location of the CSV file containing your device type information."
+msgstr "Пожалуйста, укажите местоположение CSV-файла, содержащего информацию о типе устройства."
+
+#: mactrack_device_types.php:518 mactrack_devices.php:523
+msgid "Overwrite Existing Data?"
+msgstr "Перезаписать существующие данные?"
+
+#: mactrack_device_types.php:519 mactrack_devices.php:524
+msgid "Should the import process be allowed to overwrite existing data?  Please note, this does not mean delete old row, only replace duplicate rows."
+msgstr "Должен ли процесс импорта быть разрешен для перезаписи существующих данных?  Обратите внимание, что это не означает удаление старой строки, а только замена дубликатов строк."
+
+#: mactrack_device_types.php:522 mactrack_devices.php:527
+msgid "Allow Existing Rows to be Updated?"
+msgstr "Разрешить обновление существующих строк?"
+
+#: mactrack_device_types.php:527 mactrack_devices.php:532
+msgid "Required File Format Notes"
+msgstr "Примечания к требуемому формату файла"
+
+#: mactrack_device_types.php:530 mactrack_devices.php:535
+msgid "The file must contain a header row with the following column headings."
+msgstr "Файл должен содержать строку заголовка со следующими заголовками столбцов."
+
+#: mactrack_device_types.php:532
+msgid " - A common name for the device.  For example Cisco 6509 Switch"
+msgstr " - Общее название устройства.  Например, Cisco 6509 Переключатель"
+
+#: mactrack_device_types.php:533
+msgid " - The vendor who produces this device"
+msgstr " - Продавец, который производит это устройство"
+
+#: mactrack_device_types.php:534
+msgid " - The type of device this is.  See the notes below for this integer value"
+msgstr " - Какой это тип устройства.  Смотрите примечания ниже для этого целочисленного значения."
+
+#: mactrack_device_types.php:535
+msgid " - A unique set of characters from the snmp sysDescr that uniquely identify this device"
+msgstr " - Уникальный набор символов из snmp sysDescr, которые однозначно идентифицируют это устройство."
+
+#: mactrack_device_types.php:536
+msgid " - The vendor specific snmp sysObjectID that distinguishes this device from the next"
+msgstr " - Snmp sysObjectID для конкретного производителя, который отличает это устройство от следующего"
+
+#: mactrack_device_types.php:537
+msgid " - The scanning function that will be used to scan this device type"
+msgstr " - Функция сканирования, которая будет использоваться для сканирования данного типа устройства"
+
+#: mactrack_device_types.php:538
+msgid " - The IP scanning function that will be used to scan this device type"
+msgstr " - Функция сканирования по IP-адресу, которая будет использоваться для сканирования данного типа устройства"
+
+#: mactrack_device_types.php:539
+msgid " - The 802.1x scanning function that will be used to scan this device type"
+msgstr " - Функция сканирования 802.1x, которая будет использоваться для сканирования данного типа устройства."
+
+#: mactrack_device_types.php:540
+msgid " - If the Serial Number for this device type can be obtained via an SNMP Query, add it's OID here"
+msgstr " - Если серийный номер для данного типа устройства можно получить с помощью запроса SNMP Query, добавьте здесь OID."
+
+#: mactrack_device_types.php:541
+msgid " - If your scanning function does not have the ability to isolate trunk ports or link ports, this is the starting port number for user ports"
+msgstr " - Если функция сканирования не имеет возможности изолировать магистральные порты или соединительные порты, это номер начального порта для пользовательских портов."
+
+#: mactrack_device_types.php:542
+msgid " - Same as the lowPort with the exception that this is the high numbered user port number"
+msgstr " - То же, что и lowPort, за исключением того, что это номер пользовательского порта с высоким номером."
+
+#: mactrack_device_types.php:543
+msgid " - Disabled type is not used"
+msgstr "- Отключенный тип не используется"
+
+#: mactrack_device_types.php:545 mactrack_devices.php:558
+msgid "The primary key for this table is a combination of the following three fields:"
+msgstr "Первичным ключом для данной таблицы является комбинация следующих трех полей:"
+
+#: mactrack_device_types.php:549
+msgid "Therefore, if you attempt to import duplicate device types, the existing data will be updated with the new information."
+msgstr "Поэтому, если вы попытаетесь импортировать дублирующие друг друга типы устройств, существующие данные будут обновлены новой информацией."
+
+#: mactrack_device_types.php:551 mactrack_devices.php:564
+msgid " is an integer field and must be one of the following:"
+msgstr " целочисленное поле и должно быть одним из следующих:"
+
+#: mactrack_device_types.php:553 mactrack_devices.php:566
+msgid "1 - Switch/Hub"
+msgstr "1 - Переключатель/хаб"
+
+#: mactrack_device_types.php:554 mactrack_devices.php:567
+msgid "2 - Switch/Router"
+msgstr "2 - Переключатель/маршрутизатор"
+
+#: mactrack_device_types.php:555 mactrack_devices.php:568
+msgid "3 - Router"
+msgstr "3 - Маршрутизатор"
+
+#: mactrack_device_types.php:557
+msgid "The devices device type is determined by scanning it's snmp agent for the sysObjectID and sysDescription and comparing it against values in the device types database.  The first match that is found in the database is used direct Device Tracking as to how to scan it.  Therefore, it is very important that you select valid sysObjectID_match, sysDescr_match, and scanning function for your devices."
+msgstr "Тип устройства определяется путем сканирования агента snmp на наличие sysObjectID и sysDescription и сравнения его со значениями в базе данных типов устройств.  Первое совпадение, найденное в базе данных, используется для непосредственного отслеживания устройства, чтобы определить, как его сканировать.  Поэтому очень важно, чтобы вы выбрали правильные функции sysObjectID_match, sysDescr_match и сканирования для ваших устройств."
+
+#: mactrack_device_types.php:574 mactrack_device_types.php:1090
+#: mactrack_devices.php:1186 setup.php:885
+msgid "Switch/Hub"
+msgstr "Переключатель/хаб"
+
+#: mactrack_device_types.php:575 mactrack_device_types.php:1091
+#: mactrack_devices.php:1187 mactrack_view_devices.php:458 setup.php:886
+msgid "Switch/Router"
+msgstr "Переключатель/маршрутизатор"
+
+#: mactrack_device_types.php:576 mactrack_device_types.php:1092
+#: mactrack_devices.php:1188 mactrack_view_devices.php:459 setup.php:887
+msgid "Router"
+msgstr "Роутер"
+
+#: mactrack_device_types.php:724
+#, php-format
+msgid "HEADER LINE PROCESSED OK:  <br>Columns found where: %s"
+msgstr "СТРОКА ЗАГОЛОВКА ОБРАБОТАНА НОРМАЛЬНО:  <Колонны нашли где: %s"
+
+#: mactrack_device_types.php:726 mactrack_devices.php:729
+#, php-format
+msgid "HEADER LINE PROCESSING ERROR: Missing required field <br>Columns found where: %s"
+msgstr "ОШИБКА ОБРАБОТКИ СТРОКИ ЗАГОЛОВКА: Отсутствует требуемое поле <br>Стаблицы найдены где: %s"
+
+#: mactrack_device_types.php:782
+msgid "Unknown Assume \"Switch/Hub\""
+msgstr "Неизвестно Предполагается, что \"Коммутатор/Центральный узел\"."
+
+#: mactrack_device_types.php:817 mactrack_device_types.php:832
+#, php-format
+msgid "INSERT SUCCEEDED: Vendor: %s, Description: %s, Type: %s, sysDescr: %s, sysObjectID: %s"
+msgstr "ВСТАВКА ПРОШЛА УСПЕШНО: Поставщик: %s, Описание: %s, Type: %s, sysDescr: %s, sysObjectID: %s"
+
+#: mactrack_device_types.php:819 mactrack_device_types.php:834
+#, php-format
+msgid "INSERT FAILED: Vendor: %s, Description: %s, Type: %s, sysDescr: %s, sysObjectID: %s"
+msgstr "ИНСЕРТ ФАЙЛЕД: Поставщик: %s, Описание: %s, Type: %s, sysDescr: %s, sysObjectID: %s"
+
+#: mactrack_device_types.php:826
+#, php-format
+msgid "INSERT SKIPPED, EXISTING: Vendor: %s, Description: %s, Type: %s, sysDescr: %s, sysObjectID: %s"
+msgstr "ВСТАВКА ПРОПУЩЕНА, СУЩЕСТВУЮЩАЯ: Поставщик: %s, Описание: %s, Type: %s, sysDescr: %s, sysObjectID: %s"
+
+#: mactrack_device_types.php:860
+#, php-format
+msgid "Device Tracking Device Types [edit: %s]"
+msgstr "Типы устройств слежения за устройством [редактирование: %s]"
+
+#: mactrack_device_types.php:862
+msgid "Device Tracking Device Types [new]"
+msgstr "Типы устройств слежения за устройствами [новые]"
+
+#: mactrack_device_types.php:936
+msgid "Device Tracking Device Type Filters"
+msgstr "Фильтры типа устройства слежения за устройством Фильтры типа устройства"
+
+#: mactrack_device_types.php:951
+msgid "Device Type Description"
+msgstr "Тип устройства Описание устройства"
+
+#: mactrack_device_types.php:953 mactrack_devices.php:1068
+#: mactrack_sites.php:502 mactrack_view_devices.php:283
+#: mactrack_view_sites.php:348 setup.php:1014
+msgid "Device Type"
+msgstr "Тип устройства"
+
+#: mactrack_device_types.php:954
+msgid "Port Scanner"
+msgstr "Сканер портов"
+
+#: mactrack_device_types.php:955
+msgid "IP Scanner"
+msgstr "IP-сканер"
+
+#: mactrack_device_types.php:956
+msgid "Dot1x Scanner"
+msgstr "Сканер Dot1x"
+
+#: mactrack_device_types.php:957
+msgid "sysDescription Match"
+msgstr "SysDescription Match (Совпадение систем)"
+
+#: mactrack_device_types.php:958
+msgid "Vendor OID Match"
+msgstr "Соответствие OID поставщика"
+
+#: mactrack_device_types.php:964 mactrack_device_types.php:1037 setup.php:969
+msgid "Device Types"
+msgstr "Типы устройств"
+
+#: mactrack_device_types.php:1002 mactrack_device_types.php:1102
+#: mactrack_view_macs.php:1207
+msgid "No"
+msgstr "Нет"
+
+#: mactrack_device_types.php:1002 mactrack_device_types.php:1101
+#: mactrack_view_macs.php:1206
+msgid "Yes"
+msgstr "Да"
+
+#: mactrack_device_types.php:1007
+msgid "No Device Tracking Device Types Found"
+msgstr "Отсутствие типов устройств слежения за устройствами не обнаружено"
+
+#: mactrack_device_types.php:1053
+msgid "Submit Query"
+msgstr "Отправить запрос"
+
+#: mactrack_device_types.php:1054
+msgid "Clear Filtered Results"
+msgstr "Очистить отфильтрованные результаты"
+
+#: mactrack_device_types.php:1055
+msgid "Rescan"
+msgstr "Повторное сканирование"
+
+#: mactrack_device_types.php:1055
+msgid "Scan Active Devices for Unknown Device Types"
+msgstr "Типы устройств слежения за устройствами"
+
+#: mactrack_device_types.php:1056 mactrack_devices.php:1172
+msgid "Import"
+msgstr "Импорт"
+
+#: mactrack_device_types.php:1056
+msgid "Import Device Types from a CSV File"
+msgstr "Импорт типов устройств из локального файла"
+
+#: mactrack_device_types.php:1057
+msgid "Export Device Types to Share with Others"
+msgstr "Импорт типов устройств из локального файла"
+
+#: mactrack_device_types.php:1068 mactrack_sites.php:498
+#: mactrack_view_sites.php:344 setup.php:1007
+msgid "Vendor"
+msgstr "Продавец"
+
+#: mactrack_device_types.php:1072 mactrack_device_types.php:1089
+#: mactrack_device_types.php:1100 mactrack_devices.php:1156
+#: mactrack_view_arp.php:455 mactrack_view_arp.php:522
+#: mactrack_view_devices.php:428 mactrack_view_dot1x.php:541
+#: mactrack_view_dot1x.php:637 mactrack_view_dot1x.php:675
+#: mactrack_view_interfaces.php:498 mactrack_view_interfaces.php:556
+#: mactrack_view_interfaces.php:586 mactrack_view_macs.php:1069
+#: mactrack_view_macs.php:1136 mactrack_view_macs.php:1169
+#: mactrack_view_macs.php:1205 setup.php:923
+msgid "All"
+msgstr "Все"
+
+#: mactrack_device_types.php:1085 mactrack_devices.php:1181
+#: mactrack_view_devices.php:452 mactrack_view_interfaces.php:368
+#: mactrack_view_interfaces.php:552
+msgid "Type"
+msgstr "Тип"
+
+#: mactrack_device_types.php:1096 mactrack_utilities.php:266
+msgid "Enabled"
+msgstr "Включенные"
+
+#: mactrack_devices.php:33
+msgid "Enable"
+msgstr "Включить"
+
+#: mactrack_devices.php:34 mactrack_macwatch.php:31
+msgid "Disable"
+msgstr "Выключен вручную"
+
+#: mactrack_devices.php:35
+msgid "Change SNMP Options"
+msgstr "Изменение параметров протокола SNMP"
+
+#: mactrack_devices.php:36
+msgid "Change Device Port Values"
+msgstr "Изменение значений порта устройства"
+
+#: mactrack_devices.php:37
+msgid "Connect to Cacti Host via Hostname"
+msgstr "Подключение к Cacti Host через Hostname (Имя хоста)"
+
+#: mactrack_devices.php:38
+msgid "Copy SNMP Settings from Cacti Host"
+msgstr "Копирование настроек SNMP с Cacti Host'а"
+
+#: mactrack_devices.php:256
+msgid "You must select at least one device."
+msgstr "Вы должны выбрать хотя бы одно устройство."
+
+#: mactrack_devices.php:264
+msgid "Click 'Continue' to enable the following devices."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы включить следующие устройства."
+
+#: mactrack_devices.php:271
+msgid "Click 'Continue' to disable the following devices."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы отключить следующие устройства."
+
+#: mactrack_devices.php:278
+msgid "Click 'Continue' to change SNMP parameters for the following devices, check the box next to the fields you want to update, and fill in the new value."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы изменить параметры SNMP для следующих устройств, установите флажок рядом с полями, которые вы хотите обновить, и введите новое значение."
+
+#: mactrack_devices.php:308
+msgid "Click 'Continue' to change upper or lower port parameters for the following devices, check the box next to the fields you want to update, and fill in the new value."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы изменить параметры верхнего или нижнего порта для следующих устройств, установите флажок рядом с полями, которые вы хотите обновить, и введите новое значение."
+
+#: mactrack_devices.php:338
+msgid "Click 'Continue' to connect the following devices to their respective Cacti Device.  The relation will be built on equal hostnames. Description will be updated as well."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы подключить следующие устройства к соответствующему устройству Cacti Device.  Отношение будет построено на равных именах хостов. Описание также будет обновлено."
+
+#: mactrack_devices.php:345
+msgid "Click 'Continue' to copy SNMP Settings from connected Cacti Device to Device Tracking Device.  All not connected Devices will silently be skipped. SNMP retries will be taken from Ping retries."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы скопировать настройки SNMP с подключенного устройства Cacti Device на устройство слежения за устройством.  Все не подключенные Устройства будут бесшумно пропущены. Повторные попытки SNMP будут выполняться из повторных попыток Ping."
+
+#: mactrack_devices.php:352
+msgid "Click 'Continue' to delete the following Devices"
+msgstr "Нажмите кнопку \"Продолжить\", чтобы удалить следующие устройства."
+
+#: mactrack_devices.php:512
+msgid "Import Device Tracking Devices"
+msgstr "Импорт устройств слежения за устройствами"
+
+#: mactrack_devices.php:515
+msgid "Import Devices from Local File"
+msgstr "Импорт устройств из локального файла"
+
+#: mactrack_devices.php:516
+msgid "Please specify the location of the CSV file containing your device information."
+msgstr "Пожалуйста, укажите местоположение CSV-файла, содержащего информацию о вашем устройстве."
+
+#: mactrack_devices.php:537
+msgid " - The SiteID known to Device Tracking for this device"
+msgstr " - ID сайта, известный как \"Отслеживание устройства\" для данного устройства."
+
+#: mactrack_devices.php:538
+msgid " - A simple name for the device.  For example Cisco 6509 Switch"
+msgstr " - Простое имя для устройства.  Например, Cisco 6509 Переключатель"
+
+#: mactrack_devices.php:539
+msgid " - The IP Address or DNS Name for the device"
+msgstr " - IP-адрес или DNS-имя устройства"
+
+#: mactrack_devices.php:540
+msgid " - More detailed information about the device, including location, environmental conditions, etc."
+msgstr " - Более подробная информация об устройстве, включая местоположение, условия окружающей среды и т.д."
+
+#: mactrack_devices.php:541
+msgid " - A list of ports that should not be scanned for user devices"
+msgstr " - Список портов, которые не следует сканировать на наличие пользовательских устройств."
+
+#: mactrack_devices.php:542
+msgid " - Redundant information indicating the intended device type.  See below for valid values."
+msgstr " - Избыточная информация, указывающая на предполагаемый тип устройства.  Ниже приведены действительные значения."
+
+#: mactrack_devices.php:543
+msgid " - Id of a set of SNMP options"
+msgstr " - Идентификатор набора опций SNMP"
+
+#: mactrack_devices.php:544
+msgid " - The current snmp read string for the device"
+msgstr " - Текущая строка чтения snmp для устройства"
+
+#: mactrack_devices.php:545
+msgid " - The snmp version you wish to scan this device with.  Valid values are 1, 2 and 3"
+msgstr " - Версия snmp, с помощью которой вы хотите отсканировать данное устройство.  Действительные значения 1, 2 и 3"
+
+#: mactrack_devices.php:546
+msgid " - The UDP port that the snmp agent is running on"
+msgstr " - UDP-порт, на котором работает snmp-агент."
+
+#: mactrack_devices.php:547
+msgid " - The timeout in milliseconds to wait for an snmp response before trying again"
+msgstr " - Тайм-аут в миллисекундах для ожидания ответа snmp, прежде чем снова попытаться сделать попытку"
+
+#: mactrack_devices.php:548
+msgid " - The number of times to retry a snmp request before giving up"
+msgstr " - Количество повторных попыток отправки snmp-запроса, прежде чем отказываться от него."
+
+#: mactrack_devices.php:549
+msgid " - Specified the number of OID's that can be obtained in a single SNMP Get request"
+msgstr " - Указано количество OID, которые можно получить в одном запросе на получение SNMP Get"
+
+#: mactrack_devices.php:550
+msgid " - SNMP V3: SNMP username"
+msgstr " - SNMP V3: Имя пользователя SNMP"
+
+#: mactrack_devices.php:551
+msgid " - SNMP V3: SNMP password"
+msgstr " - SNMP V3: Пароль SNMP"
+
+#: mactrack_devices.php:552
+msgid " - SNMP V3: SNMP authentication protocol"
+msgstr " - SNMP V3: Протокол аутентификации SNMP"
+
+#: mactrack_devices.php:553
+msgid " - SNMP V3: SNMP privacy passphrase"
+msgstr " - SNMP V3: Парольная фраза конфиденциальности SNMP"
+
+#: mactrack_devices.php:554
+msgid " - SNMP V3: SNMP privacy protocol"
+msgstr " - SNMP V3: Протокол конфиденциальности SNMP"
+
+#: mactrack_devices.php:555
+msgid " - SNMP V3: SNMP context"
+msgstr " - SNMP V3: Контекст SNMP"
+
+#: mactrack_devices.php:556
+msgid " - SNMP V3: SNMP engine id"
+msgstr " - SNMP V3: холостой ход двигателя SNMP"
+
+#: mactrack_devices.php:562
+msgid "Therefore, if you attempt to import duplicate devices, only the data you specify will be updated."
+msgstr "Поэтому, если вы попытаетесь импортировать дублирующие устройства, будут обновлены только те данные, которые вы укажете."
+
+#: mactrack_devices.php:727
+#, php-format
+msgid "HEADER LINE PROCESSED OK: <br>Columns found where: %s"
+msgstr "СТРОКА ЗАГОЛОВКА ОБРАБОТАНА НОРМАЛЬНО: <Колонны нашли где: %s"
+
+#: mactrack_devices.php:813 mactrack_devices.php:828
+#, php-format
+msgid "INSERT SUCCEEDED: Hostname: SiteID: %s, Device Name: %s, Hostname %s, SNMP Port: %s"
+msgstr "ВСТАВКА ВЫПОЛНЕНА УСПЕШНО: Имя хоста: Идентификатор сайта: %s, Имя устройства: %s, Имя хоста %s, Порт SNMP: %s"
+
+#: mactrack_devices.php:815 mactrack_devices.php:830
+#, php-format
+msgid "INSERT FAILED: SiteID: %s, Device Name: %s, Hostname %s, SNMP Port: %s"
+msgstr "ОШИБКА ВСТАВКИ: идентификатор сайта: %s, имя устройства: %s, имя хоста %s, порт SNMP: %s"
+
+#: mactrack_devices.php:822
+#, php-format
+msgid "INSERT SKIPPED, EXISTING: SiteID: %s, Device Name: %s, Hostname %s, SNMP Port: %s"
+msgstr "ВСТАВКА ПРОПУЩЕНА, СУЩЕСТВУЮЩАЯ: идентификатор сайта: %s, имя устройства: %s, имя хоста %s, порт SNMP: %s"
+
+#: mactrack_devices.php:857
+#, php-format
+msgid "Device Tracking Devices [edit: %s]"
+msgstr "Устройства слежения за устройствами [редактирование: %s]"
+
+#: mactrack_devices.php:861
+msgid "Device Tracking Devices [new]"
+msgstr "Устройства слежения за устройствами [новые]"
+
+#: mactrack_devices.php:874
+msgid "SNMP Information"
+msgstr "Информация SNMP"
+
+#: mactrack_devices.php:925
+msgid "System:"
+msgstr "Система:"
+
+#: mactrack_devices.php:926
+msgid "Uptime:"
+msgstr "Работает:"
+
+#: mactrack_devices.php:927
+msgid "Hostname:"
+msgstr "Имя хоста:"
+
+#: mactrack_devices.php:928
+msgid "ObjectID:"
+msgstr "Удостоверение предмета:"
+
+#: mactrack_devices.php:1033
+msgid "Device Tracking Device Filters"
+msgstr "Фильтры устройств слежения за устройствами Фильтры устройств слежения"
+
+#: mactrack_devices.php:1052 mactrack_view_devices.php:267 setup.php:1255
+msgid "Device Name"
+msgstr "Имя устройства"
+
+#: mactrack_devices.php:1056 mactrack_sites.php:423 mactrack_sites.php:494
+#: mactrack_view_devices.php:271 mactrack_view_ips.php:198
+#: mactrack_view_sites.php:248 mactrack_view_sites.php:340 setup.php:1286
+#: setup.php:1427
+msgid "Site Name"
+msgstr "Имя Узла"
+
+#: mactrack_devices.php:1060 mactrack_devices.php:1238
+#: mactrack_utilities.php:280 mactrack_view_devices.php:275
+#: mactrack_view_devices.php:505 mactrack_view_dot1x.php:415
+#: mactrack_view_dot1x.php:428 mactrack_view_dot1x.php:610
+#: mactrack_view_interfaces.php:465
+msgid "Status"
+msgstr "Статус"
+
+#: mactrack_devices.php:1064 mactrack_view_devices.php:279
+#: mactrack_view_interfaces.php:364 setup.php:1262
+msgid "Hostname"
+msgstr "Имя хоста"
+
+#: mactrack_devices.php:1072
+msgid "Total IPs"
+msgstr "Всего IP"
+
+#: mactrack_devices.php:1077 mactrack_sites.php:437
+#: mactrack_view_devices.php:292 mactrack_view_sites.php:262
+msgid "User Ports"
+msgstr "Пользовательские порты"
+
+#: mactrack_devices.php:1082 mactrack_sites.php:442
+#: mactrack_view_devices.php:297 mactrack_view_sites.php:267
+msgid "User Ports Up"
+msgstr "Порты пользователей вверх"
+
+#: mactrack_devices.php:1087 mactrack_view_devices.php:302
+msgid "Trunk Ports"
+msgstr "Магистральные порты"
+
+#: mactrack_devices.php:1092 mactrack_view_devices.php:307
+msgid "Active Macs"
+msgstr "Активные компьютеры Mac"
+
+#: mactrack_devices.php:1097 mactrack_view_devices.php:317
+msgid "Last Duration"
+msgstr "Последняя продолжительность"
+
+#: mactrack_devices.php:1121
+msgid "No Device Tracking Devices"
+msgstr "Нет устройств слежения за устройствами"
+
+#: mactrack_devices.php:1157 mactrack_view_devices.php:429 setup.php:908
+#: setup.php:1040 setup.php:1049 setup.php:1058 setup.php:1273 setup.php:1289
+#: setup.php:1334 setup.php:1363
+msgid "None"
+msgstr "Нет"
+
+#: mactrack_devices.php:1247 mactrack_view_devices.php:514
+msgid "Error"
+msgstr "Ошибка"
+
+#: mactrack_devices.php:1248 mactrack_view_devices.php:515
+msgid "No Cacti Link"
+msgstr "Нет Cacti Link."
+
+#: mactrack_macauth.php:132
+msgid "You must select at least one Authorized Mac to delete."
+msgstr "Для удаления необходимо выбрать хотя бы один авторизованный Mac."
+
+#: mactrack_macauth.php:140
+msgid "Click 'Continue' to delete the following Authorized Mac's?"
+msgstr "Нажмите кнопку \"Продолжить\", чтобы удалить следующие авторизованные компьютеры Mac?"
+
+#: mactrack_macauth.php:242
+#, php-format
+msgid "Device Tracking MacAuth [edit: %s]"
+msgstr "Отслеживание устройства MacAuth [редактирование: %s]"
+
+#: mactrack_macauth.php:244
+msgid "Device Tracking MacAuth [new]"
+msgstr "Отслеживание устройства MacAuth [новое]"
+
+#: mactrack_macauth.php:306
+msgid "Device Tracking MacAuth Filters"
+msgstr "Отслеживание устройств Отслеживание MacAuth-фильтров"
+
+#: mactrack_macauth.php:319 mactrack_macwatch.php:318
+msgid "Mac Address"
+msgstr "Mac Address"
+
+#: mactrack_macauth.php:320 setup.php:1574
+msgid "Reason"
+msgstr "Причина"
+
+#: mactrack_macauth.php:321
+msgid "Added/Modified"
+msgstr "Добавлено/изменено"
+
+#: mactrack_macauth.php:322
+msgid "By"
+msgstr "От"
+
+#: mactrack_macauth.php:327
+msgid "Authorized Mac Addresses"
+msgstr "Авторизованные адреса Mac"
+
+#: mactrack_macauth.php:348
+msgid "No Authorized Mac Addresses Found"
+msgstr "Не найдено ни одного авторизованного Mac-адреса"
+
+#: mactrack_macauth.php:376 mactrack_vendormacs.php:205
+#: mactrack_view_macs.php:1092
+msgid "MAC's"
+msgstr "MAC's"
+
+#: mactrack_macwatch.php:143
+msgid "Click 'Continue' to delete the following watched Mac's?"
+msgstr "Нажмите кнопку \"Продолжить\", чтобы удалить следующие просматриваемые компьютеры Mac?"
+
+#: mactrack_macwatch.php:238
+#, php-format
+msgid "Device Tracking MacWatch [edit: %s]"
+msgstr "Отслеживание устройств MacWatch [редактирование: %s]"
+
+#: mactrack_macwatch.php:240
+msgid "Device Tracking MacWatch [new]"
+msgstr "Отслеживание устройств MacWatch [новое]"
+
+#: mactrack_macwatch.php:302
+msgid "Device Tracking MacWatch Filters"
+msgstr "Отслеживание устройств Фильтры MacWatch для MacWatch"
+
+#: mactrack_macwatch.php:314
+msgid "Watch Name"
+msgstr "Смотреть Имя"
+
+#: mactrack_macwatch.php:322 setup.php:1516
+msgid "Ticket Number"
+msgstr "ბილეთის ნომერი "
+
+#: mactrack_macwatch.php:326
+msgid "First Seen"
+msgstr "Первый раз вижу"
+
+#: mactrack_macwatch.php:330
+msgid "Last Seen"
+msgstr "Последнее посещение"
+
+#: mactrack_macwatch.php:337 mactrack_macwatch.php:393
+msgid "Watches"
+msgstr "Часы"
+
+#: mactrack_macwatch.php:362
+msgid "No Device Tracking Watched Macs Found"
+msgstr "Нет отслеживание устройства Наблюдаемые компьютеры Mac найдены"
+
+#: mactrack_sites.php:139
+msgid "Click 'Continue' to delete the following Site(s)?"
+msgstr "Нажмите кнопку \"Продолжить\", чтобы удалить следующие сайты?"
+
+#: mactrack_sites.php:146
+msgid "You must select at least one site."
+msgstr "Вы должны выбрать хотя бы один сайт."
+
+#: mactrack_sites.php:358
+#, php-format
+msgid "Device Tracking Site [edit: %s]"
+msgstr "Сайт слежения за устройством [редактирование: %s]"
+
+#: mactrack_sites.php:360
+msgid "Device Tracking Site [new]"
+msgstr "Сайт слежения за устройствами [новое]"
+
+#: mactrack_sites.php:392
+msgid "Device Tracking Site Filters"
+msgstr "Фильтры объектов для отслеживания устройств"
+
+#: mactrack_sites.php:432 mactrack_sites.php:512 mactrack_view_devices.php:287
+#: mactrack_view_sites.php:257 mactrack_view_sites.php:357
+msgid "Total IP's"
+msgstr "Полный IP-адрес"
+
+#: mactrack_sites.php:447 mactrack_sites.php:532 mactrack_view_sites.php:272
+#: mactrack_view_sites.php:377
+msgid "MACS Found"
+msgstr "MACS найдено"
+
+#: mactrack_sites.php:452 mactrack_view_sites.php:277
+msgid "Device Errors"
+msgstr "Ошибки устройства"
+
+#: mactrack_sites.php:483 mactrack_sites.php:563 mactrack_view_sites.php:324
+#: mactrack_view_sites.php:422
+msgid "No Device Tracking Sites Found"
+msgstr "Отсутствие сайтов отслеживания устройств не обнаружено"
+
+#: mactrack_sites.php:507 mactrack_view_sites.php:352
+msgid "Total Devices"
+msgstr "Всего Устройства"
+
+#: mactrack_sites.php:517 mactrack_view_sites.php:362
+msgid "Total User Ports"
+msgstr "Всего пользовательских портов"
+
+#: mactrack_sites.php:522 mactrack_view_sites.php:367
+msgid "Total Oper Ports"
+msgstr "Итого операционные порты"
+
+#: mactrack_sites.php:527 mactrack_view_sites.php:372
+msgid "Total Trunks"
+msgstr "Всего Магистрали"
+
+#: mactrack_snmp.php:247
+msgid "You must select at least one SNMP Option."
+msgstr "Вы должны выбрать хотя бы одну опцию SNMP."
+
+#: mactrack_snmp.php:255
+msgid "Click 'Continue' to delete the following SNMP Option(s)."
+msgstr "Нажмите \"Продолжить\", чтобы удалить следующие опции SNMP."
+
+#: mactrack_snmp.php:262
+msgid "Click 'Continue' to duplicate the following SNMP Option(s). You can optionally change the title format for the new SNMP Options."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы скопировать следующие опции SNMP. Можно также изменить формат заголовка для новых параметров SNMP."
+
+#: mactrack_snmp.php:264
+msgid "<name> (1)"
+msgstr "<имя> (1)"
+
+#: mactrack_snmp.php:264
+msgid "Name Format:"
+msgstr "Формат имени:"
+
+#: mactrack_snmp.php:338
+#, php-format
+msgid "SNMP Options [edit %s]"
+msgstr "Параметры SNMP [Редактировать %s]"
+
+#: mactrack_snmp.php:340
+msgid "SNMP Options [new]"
+msgstr "Параметры SNMP [новые]"
+
+#: mactrack_snmp.php:408
+#, php-format
+msgid "SNMP Option Set [edit: %s]"
+msgstr "Установить Параметры SNMP [Изменить: %s]"
+
+#: mactrack_snmp.php:410
+msgid "SNMP Option Set [new]"
+msgstr "Опция SNMP Установить [new]"
+
+#: mactrack_snmp.php:435 mactrack_snmp.php:529 setup.php:592
+msgid "Device Tracking SNMP Options"
+msgstr "Параметры отслеживания устройства Отслеживание SNMP-параметров"
+
+#: mactrack_snmp.php:438
+msgid "Item"
+msgstr "Пункт"
+
+#: mactrack_snmp.php:439 setup.php:477
+msgid "Version"
+msgstr "Версия"
+
+#: mactrack_snmp.php:440 setup.php:484
+msgid "Community"
+msgstr "Сообщество"
+
+#: mactrack_snmp.php:441 setup.php:499
+msgid "Port"
+msgstr "Порт"
+
+#: mactrack_snmp.php:442 setup.php:507
+msgid "Timeout"
+msgstr "Пауза"
+
+#: mactrack_snmp.php:443 setup.php:515
+msgid "Retries"
+msgstr "Попытки"
+
+#: mactrack_snmp.php:444
+msgid "Max OIDs"
+msgstr "Макс OIDS"
+
+#: mactrack_snmp.php:445 mactrack_view_dot1x.php:409
+#: mactrack_view_dot1x.php:423
+msgid "Username"
+msgstr "Имя Пользователя"
+
+#: mactrack_snmp.php:446
+msgid "Auth Proto"
+msgstr "Авторский прототип"
+
+#: mactrack_snmp.php:447
+msgid "Priv Proto"
+msgstr "Приватный прототип"
+
+#: mactrack_snmp.php:448 mactrack_view_devices.php:264
+#: mactrack_view_dot1x.php:406 mactrack_view_dot1x.php:420
+#: mactrack_view_interfaces.php:360 mactrack_view_ips.php:195
+#: mactrack_view_macs.php:674 mactrack_view_sites.php:245
+#: mactrack_view_sites.php:337 setup.php:585 setup.php:599 setup.php:641
+#: setup.php:662 setup.php:683 setup.php:704 setup.php:725
+msgid "Actions"
+msgstr "Действия"
+
+#: mactrack_snmp.php:476
+msgid "No SNMP Items Found"
+msgstr "Элементы SNMP не найдены"
+
+#: mactrack_snmp.php:554
+msgid "Title of SNMP Option Set"
+msgstr "Название набора опций SNMP"
+
+#: mactrack_snmp.php:559
+msgid "SNMP Settings"
+msgstr "Настройки SNMP"
+
+#: mactrack_snmp.php:576
+msgid "No SNMP Option Sets Found"
+msgstr "SNMP параметры не найдены"
+
+#: mactrack_snmp.php:606
+msgid "Options"
+msgstr "Опции"
+
+#: mactrack_utilities.php:167
+msgid "Device Tracking Process Status"
+msgstr "Статус процесса отслеживания устройства"
+
+#: mactrack_utilities.php:187 mactrack_utilities.php:200
+msgid "Refresh"
+msgstr "Обновить"
+
+#: mactrack_utilities.php:238
+msgid "Current Process Status"
+msgstr "Текущее состояние процесса"
+
+#: mactrack_utilities.php:240
+msgid "The Device Tracking Poller is:"
+msgstr "Устройство слежения за Поллером:"
+
+#: mactrack_utilities.php:243
+msgid "Running Processes:"
+msgstr "Запуск процессов:"
+
+#: mactrack_utilities.php:246
+msgid "Last Time Poller Started:"
+msgstr "В прошлый раз, когда Поллер начинал:"
+
+#: mactrack_utilities.php:248
+msgid "Poller Frequency:"
+msgstr "Poller Frequency:"
+
+#: mactrack_utilities.php:250
+msgid "Approx. Next Runtime:"
+msgstr "Приблизительно. Следующее время выполнения:"
+
+#: mactrack_utilities.php:252
+msgid "Approx. Next DB Maintenance:"
+msgstr "Приблизительно. Следующее обслуживание БД:"
+
+#: mactrack_utilities.php:254
+msgid "Run Time Details"
+msgstr "Детали времени работы"
+
+#: mactrack_utilities.php:256
+msgid "Last Poller Runtime:"
+msgstr "Последнее время Поллера:"
+
+#: mactrack_utilities.php:258
+msgid "Last Poller Maintenance Runtime:"
+msgstr "Последнее время технического обслуживания Поллера:"
+
+#: mactrack_utilities.php:260
+msgid "Maximum Concurrent Processes:"
+msgstr "Максимальное количество одновременных процессов:"
+
+#: mactrack_utilities.php:260
+msgid "processes"
+msgstr "Процессы"
+
+#: mactrack_utilities.php:262
+msgid "Maximum Per Device Scan Time:"
+msgstr "Максимальное время сканирования одного устройства:"
+
+#: mactrack_utilities.php:262
+msgid "minutes"
+msgstr "минут"
+
+#: mactrack_utilities.php:264
+msgid "DNS Configuration Information"
+msgstr "Информация о конфигурации DNS"
+
+#: mactrack_utilities.php:266
+msgid "Reverse DNS Resolution is"
+msgstr "Обратное DNS разрешение составляет"
+
+#: mactrack_utilities.php:268
+msgid "Primary DNS Server:"
+msgstr "Основной DNS-сервер:"
+
+#: mactrack_utilities.php:270
+msgid "Secondary DNS Server:"
+msgstr "Вторичный DNS-сервер:"
+
+#: mactrack_utilities.php:272
+msgid "DNS Resolution Timeout:"
+msgstr "Таймаут разрешения DNS:"
+
+#: mactrack_utilities.php:272
+msgid "milliseconds"
+msgstr "миллисекунд"
+
+#: mactrack_utilities.php:276
+msgid "Running Process Summary"
+msgstr "Краткое описание текущего процесса"
+
+#: mactrack_utilities.php:278
+msgid "The DNS Resolver is Not Running"
+msgstr "DNS Resolver is Not Running (Разрешение DNS) Не работает"
+
+#: mactrack_utilities.php:278
+msgid "The DNS Resolver is Running"
+msgstr "DNS Resolver is Running (Разрешитель DNS работает)"
+
+#: mactrack_utilities.php:280
+msgid "Date Started"
+msgstr "Дата начала"
+
+#: mactrack_utilities.php:314
+msgid "Completed"
+msgstr "Завершено"
+
+#: mactrack_utilities.php:326
+msgid "Waiting"
+msgstr "Ожидание"
+
+#: mactrack_utilities.php:333
+msgid "Other"
+msgstr "Другое"
+
+#: mactrack_utilities.php:349 mactrack_utilities.php:407
+#: mactrack_utilities.php:430
+msgid "Are You Sure?"
+msgstr "Вы уверены?"
+
+#: mactrack_utilities.php:349
+msgid "Are you sure you want to delete all the Port to MAC to IP results from the system?"
+msgstr "Вы уверены, что хотите удалить из системы все результаты Port to MAC to IP?"
+
+#: mactrack_utilities.php:396 mactrack_utilities.php:419
+msgid "Device Tracking Database Results"
+msgstr "Результаты базы данных по отслеживанию устройств"
+
+#: mactrack_utilities.php:397 mactrack_utilities.php:467
+#, php-format
+msgid "The following number of records have been removed from the database: %s"
+msgstr "Количество удаленных из базы данных записей: %s"
+
+#: mactrack_utilities.php:407
+msgid "Are you sure you want to delete all the Aggregated Port to MAC to IP results from the system?"
+msgstr "Вы уверены, что хотите удалить из системы все агрегированные результаты с порта на MAC-адрес IP?"
+
+#: mactrack_utilities.php:420
+#, php-format
+msgid "The following number of records have been removed from the aggergated table: %s"
+msgstr "Из сводной таблицы удалено следующее количество записей: %s"
+
+#: mactrack_utilities.php:430
+msgid "Are you sure you want to delete and recreate all the Aggregated Port to MAC to IP results from the system?"
+msgstr "Вы уверены, что хотите удалить и воссоздать все результаты Агрегированного порта в MAC-адрес IP из системы?"
+
+#: mactrack_utilities.php:456
+#, php-format
+msgid "The following number of records have been removed from the aggergated table: %s.  And %s records will be added."
+msgstr "Из агрегированной таблицы удалено следующее количество записей: %s.  И будут добавлены записи %s."
+
+#: mactrack_utilities.php:477
+msgid "The Device Tracking scanning functions have been purged.  They will be recreated once you either edit a device or device type."
+msgstr "Выполнена очистка функций сканирования Отслеживание устройства.  Они будут воссозданы после редактирования устройства или типа устройства."
+
+#: mactrack_utilities.php:482
+msgid "Cacti Device Tracking System Utilities"
+msgstr "Утилиты системы слежения за устройствами Cacti"
+
+#: mactrack_utilities.php:484
+msgid "Process Status Information"
+msgstr "Информация о состоянии процесса"
+
+#: mactrack_utilities.php:493 setup.php:816
+msgid "View Device Tracking Process Status"
+msgstr "Просмотр состояния процесса отслеживания устройства"
+
+#: mactrack_utilities.php:496
+msgid "This option will let you show and set process information associated with the Device Tracking polling process."
+msgstr "Эта опция позволяет отображать и настраивать информацию о процессе, связанную с процессом опроса \"Отслеживание устройства\"."
+
+#: mactrack_utilities.php:500
+msgid "Database Administration"
+msgstr "Администрирование базы данных"
+
+#: mactrack_utilities.php:504 setup.php:781
+msgid "Perform Database Maintenance"
+msgstr "Выполнить обслуживание базы данных"
+
+#: mactrack_utilities.php:507
+msgid "Deletes expired Port to MAC to IP associations from the database.  Only records that have expired, based upon your criteria are removed."
+msgstr "Удаляет из базы данных истекший порт в MAC-адрес IP-ассоциаций.  Удаляются только те записи, срок действия которых истек, в соответствии с вашими критериями."
+
+#: mactrack_utilities.php:513
+msgid "Refresh IEEE Vendor MAC/OUI Database"
+msgstr "Обновление базы данных поставщиков IEEE по MAC/OUI поставщикам"
+
+#: mactrack_utilities.php:516
+msgid "This function will download and install the latest OIU database from the IEEE Website.  Each Network Interface Card (NIC) has a MAC Address.  The MAC Address can be broken into two parts.  The first part of the MAC Address contains the Vendor MAC.  The Vendor MAC identifies who manufactured the part.  This will be helpful in spot checking for rogue devices on your network."
+msgstr "Эта функция загрузит и установит последнюю базу данных OIU с веб-сайта IEEE.  Каждая плата сетевого интерфейса (NIC) имеет MAC-адрес.  MAC-адрес можно разбить на две части.  Первая часть MAC-адреса содержит MAC-адрес поставщика.  MAC-адрес поставщика идентифицирует изготовителя детали.  Это будет полезно при выборочной проверке на наличие несанкционированных устройств в вашей сети."
+
+#: mactrack_utilities.php:522 setup.php:788
+msgid "Refresh Scanning Functions"
+msgstr "Обновить функции сканирования"
+
+#: mactrack_utilities.php:525
+msgid "Deletes old and potentially stale Device Tracking scanning functions from the drop-down you receive when you edit a device type."
+msgstr "Удаление старых и потенциально устаревших функций сканирования для отслеживания устройств из выпадающего списка, который вы получаете при редактировании типа устройства."
+
+#: mactrack_utilities.php:531
+msgid "Remove All Scan Results"
+msgstr "Удалить все результаты сканирования"
+
+#: mactrack_utilities.php:534
+msgid "Deletes <strong>ALL</strong> Port to MAC to IP associations from the database all IP Addresses, IP Ranges, and VLANS.  This utility is good when you want to start over.  <strong>DANGER: All prior data is deleted.</strong>"
+msgstr "Удаляет <strong>ALL</strong> Port to MAC to IP Association из базы данных все IP-адреса, IP-диапазоны и VLANS.  Эта утилита полезна, когда вы хотите начать все сначала.  <strong>DANGER: все предыдущие данные удалены.</strong>."
+
+#: mactrack_utilities.php:538
+msgid "Aggregated Table Administration"
+msgstr "Агрегированная Таблица Администрирование"
+
+#: mactrack_utilities.php:542
+msgid "Remove All Aggregated Results"
+msgstr "Удалить все агрегированные результаты"
+
+#: mactrack_utilities.php:545
+msgid "Deletes ALL <strong>Aggregated</strong> (Not Scan Results) Port to MAC to IP associations from the database.  Data will again be collected on the basis of <strong>only new</strong> scanned data in the next mactrack poller run."
+msgstr "Удаление из базы данных ВСЕГО <strong>Агрегированного</strong> (не результатов сканирования) порта в MAC-адрес IP-ассоциации.  Данные снова будут собраны на основе <strong> только новых</strong> отсканированных данных в следующем цикле опроса тактрака."
+
+#: mactrack_utilities.php:551
+msgid "Perform Aggregate Table Rebuild"
+msgstr "Выполнить восстановление агрегированных таблиц"
+
+#: mactrack_utilities.php:554
+msgid "Deletes ALL <strong>Aggregated</strong> (Not Scan Results) Port to MAC to IP associations from the database and their re-creation based on <strong>All scanned data</strong> now."
+msgstr "Удаляет ВСЕ <strong>Агрегированный</strong> (не результаты сканирования) порт в MAC-адрес IP-ассоциации из базы данных и их воссоздание на основе <strong>Все отсканированные данные</strong> теперь."
+
+#: mactrack_vendormacs.php:139
+msgid "Device Tracking Vendor Mac Filter"
+msgstr "Отслеживание устройств Фильтр Mac-фильтр поставщика"
+
+#: mactrack_vendormacs.php:153
+msgid "Vendor MAC"
+msgstr "MAC поставщик"
+
+#: mactrack_vendormacs.php:154
+msgid "Corporation"
+msgstr "Корпорация"
+
+#: mactrack_vendormacs.php:155
+msgid "Address"
+msgstr "Адрес"
+
+#: mactrack_vendormacs.php:160 setup.php:970
+msgid "Vendor Macs"
+msgstr "Поставщики компьютеров Mac"
+
+#: mactrack_vendormacs.php:179
+msgid "No Device Tracking Vendor MACS Found"
+msgstr "Отсутствует Отслеживание устройства MACS поставщика Найдено"
+
+#: mactrack_view_arp.php:30
+msgid "Device Tracking - ARP/IP View"
+msgstr "Отслеживание устройства - ARP/IP-видоискатель"
+
+#: mactrack_view_arp.php:317 mactrack_view_dot1x.php:407
+#: mactrack_view_dot1x.php:421 mactrack_view_macs.php:677
+#: mactrack_view_macs.php:871
+msgid "Switch Name"
+msgstr "Переключить имя"
+
+#: mactrack_view_arp.php:321 mactrack_view_dot1x.php:408
+#: mactrack_view_dot1x.php:422 mactrack_view_macs.php:681
+#: mactrack_view_macs.php:875
+msgid "Switch Hostname"
+msgstr "Переключить имя хоста"
+
+#: mactrack_view_arp.php:325 mactrack_view_dot1x.php:410
+#: mactrack_view_dot1x.php:424 mactrack_view_macs.php:685
+#: mactrack_view_macs.php:879
+msgid "ED IP Address"
+msgstr "IP-адрес ED"
+
+#: mactrack_view_arp.php:334 mactrack_view_dot1x.php:411
+#: mactrack_view_macs.php:695 mactrack_view_macs.php:886
+msgid "ED DNS Hostname"
+msgstr "Имя хоста ED DNS"
+
+#: mactrack_view_arp.php:342 mactrack_view_dot1x.php:412
+#: mactrack_view_dot1x.php:425 mactrack_view_macs.php:703
+#: mactrack_view_macs.php:893
+msgid "ED MAC Address"
+msgstr "ED MAC-адрес"
+
+#: mactrack_view_arp.php:346 mactrack_view_macs.php:711
+#: mactrack_view_macs.php:901
+msgid "Vendor Name"
+msgstr "Наименование Продавца"
+
+#: mactrack_view_arp.php:350 mactrack_view_macs.php:715
+#: mactrack_view_macs.php:905
+msgid "Port Number"
+msgstr "Номер порта"
+
+#: mactrack_view_arp.php:355 mactrack_view_dot1x.php:413
+#: mactrack_view_dot1x.php:426 mactrack_view_macs.php:720
+#: mactrack_view_macs.php:910
+msgid "Port Name"
+msgstr "Имя порта"
+
+#: mactrack_view_arp.php:360 mactrack_view_dot1x.php:416
+#: mactrack_view_dot1x.php:429 mactrack_view_macs.php:735
+#: mactrack_view_macs.php:928 mactrack_view_macs.php:934
+msgid "Last Scan Date"
+msgstr "Последняя дата сканирования"
+
+#: mactrack_view_arp.php:370
+msgid "ARP Cache"
+msgstr "ARP Кэш"
+
+#: mactrack_view_arp.php:405 mactrack_view_macs.php:1014
+msgid "You must first choose a Site, Device or other search criteria."
+msgstr "Сначала вы должны выбрать сайт, устройство или другие критерии поиска."
+
+#: mactrack_view_arp.php:407
+msgid "No Device Tracking IP Results Found"
+msgstr "Нет Отслеживание устройств Отслеживание IP результатов не найдено"
+
+#: mactrack_view_arp.php:451 mactrack_view_dot1x.php:537
+#: mactrack_view_interfaces.php:582 mactrack_view_macs.php:1065
+msgid "Device"
+msgstr "Устройство"
+
+#: mactrack_view_arp.php:478 mactrack_view_ips.php:314
+msgid "IP's"
+msgstr "IP"
+
+#: mactrack_view_arp.php:503 mactrack_view_dot1x.php:595
+#: mactrack_view_macs.php:1117
+msgid "IP"
+msgstr "IP"
+
+#: mactrack_view_arp.php:518 mactrack_view_dot1x.php:633
+#: mactrack_view_macs.php:1165
+msgid "Show"
+msgstr "Показать"
+
+#: mactrack_view_arp.php:523 mactrack_view_dot1x.php:638
+#: mactrack_view_macs.php:1170
+msgid "Most Recent"
+msgstr "Самые последние"
+
+#: mactrack_view_arp.php:538 mactrack_view_dot1x.php:656
+#: mactrack_view_macs.php:1186
+msgid "MAC"
+msgstr "MAC"
+
+#: mactrack_view_devices.php:30
+msgid "Device Tracking - Device Report View"
+msgstr "Отслеживание устройства - просмотр отчета об устройстве"
+
+#: mactrack_view_devices.php:157
+msgid "Unknown Device Type"
+msgstr "Неизвестный тип устройства"
+
+#: mactrack_view_devices.php:312
+msgid "Total VLAN's"
+msgstr "Всего VLAN's"
+
+#: mactrack_view_devices.php:357
+msgid "Edit Device"
+msgstr "Редактировать устройство"
+
+#: mactrack_view_devices.php:363
+msgid "View Graphs"
+msgstr "Графики"
+
+#: mactrack_view_devices.php:365
+msgid "Device Not Mapped to Cacti Device"
+msgstr "Синхронизация устройства слежения за устройством с устройством Cacti Device"
+
+#: mactrack_view_devices.php:371 mactrack_view_ips.php:253
+#: mactrack_view_sites.php:308 mactrack_view_sites.php:403
+msgid "View MAC Addresses"
+msgstr "MAC-адреса"
+
+#: mactrack_view_devices.php:397
+msgid "No Device Tracking Devices Found"
+msgstr "Нет устройств слежения за устройством не найдено"
+
+#: mactrack_view_devices.php:457
+msgid "Hub/Switch"
+msgstr "Втулка/переключатель"
+
+#: mactrack_view_dot1x.php:31
+msgid "Device Tracking - 802.1x View"
+msgstr "Отслеживание устройства - 802.1x View"
+
+#: mactrack_view_dot1x.php:414 mactrack_view_dot1x.php:427
+#: mactrack_view_dot1x.php:671
+msgid "Domain"
+msgstr "Домен"
+
+#: mactrack_view_dot1x.php:439
+msgid "802.1x Sessions"
+msgstr "802.1x сессии"
+
+#: mactrack_view_dot1x.php:472
+msgid "No Device Tracking 802.1x Sessions Found"
+msgstr "Отслеживание устройств 802.1x сеансов не обнаружено"
+
+#: mactrack_view_dot1x.php:496
+msgid "Dot1x Scan Results"
+msgstr "Сканер Dot1x"
+
+#: mactrack_view_dot1x.php:570
+msgid "Sessions"
+msgstr "Сессии"
+
+#: mactrack_view_dot1x.php:616
+msgid "Any Status"
+msgstr "Любой cтатус"
+
+#: mactrack_view_dot1x.php:619
+msgid "No Method"
+msgstr "Метод"
+
+#: mactrack_view_dot1x.php:676
+msgid "DATA"
+msgstr "Данные"
+
+#: mactrack_view_dot1x.php:677
+msgid "VOICE"
+msgstr "ГОЛОС"
+
+#: mactrack_view_dot1x.php:683 mactrack_view_macs.php:1213
+msgid "Portname"
+msgstr "Портнем"
+
+#: mactrack_view_graphs.php:32
+msgid "Device Tracking - Monitored Device Graph View"
+msgstr "Отслеживание устройств - просмотр графиков устройств под контролем"
+
+#: mactrack_view_graphs.php:70
+msgid "Custom Graph List Applied - Filtering from List"
+msgstr "Пользовательский список применяемых графиков - Фильтрация из списка"
+
+#: mactrack_view_interfaces.php:30
+msgid "Device Tracking - Network Interfaces View"
+msgstr "Отслеживание устройств - вид сетевых интерфейсов"
+
+#: mactrack_view_interfaces.php:324
+msgid "No Device Tracking Interfaces Found"
+msgstr "Интерфейсы отслеживания устройств не обнаружены"
+
+#: mactrack_view_interfaces.php:337
+msgid "Interface Up"
+msgstr "Interface Up"
+
+#: mactrack_view_interfaces.php:338
+msgid "No Alias"
+msgstr "Нет псевдонимов"
+
+#: mactrack_view_interfaces.php:339
+msgid "Errors Present"
+msgstr "Представленные ошибки"
+
+#: mactrack_view_interfaces.php:340
+msgid "Discards Present"
+msgstr "Выбросы Представлено"
+
+#: mactrack_view_interfaces.php:341
+msgid "No Graphs"
+msgstr "Нет графиков"
+
+#: mactrack_view_interfaces.php:342
+msgid "Interface Down"
+msgstr "Интерфейс вниз"
+
+#: mactrack_view_interfaces.php:352
+msgid "Interface Scan Results"
+msgstr "Удалить все результаты сканирования"
+
+#: mactrack_view_interfaces.php:372 setup.php:1120
+msgid "Name"
+msgstr "Имя"
+
+#: mactrack_view_interfaces.php:376 setup.php:1000
+msgid "Description"
+msgstr "Описание"
+
+#: mactrack_view_interfaces.php:380
+msgid "Alias"
+msgstr "Алиас"
+
+#: mactrack_view_interfaces.php:384
+msgid "InBound %%%"
+msgstr "Входящие %"
+
+#: mactrack_view_interfaces.php:389
+msgid "OutBound %%%"
+msgstr "Исходящие %"
+
+#: mactrack_view_interfaces.php:394
+msgid "In (B/S)"
+msgstr "В (B/S)"
+
+#: mactrack_view_interfaces.php:399
+msgid "Out (B/S)"
+msgstr "Выход (B/S)"
+
+#: mactrack_view_interfaces.php:408
+msgid "In Err Total"
+msgstr "В ошибке Всего"
+
+#: mactrack_view_interfaces.php:413
+msgid "In Disc Total"
+msgstr "Всего на диске"
+
+#: mactrack_view_interfaces.php:418
+msgid "UProto Total"
+msgstr "UProto Всего"
+
+#: mactrack_view_interfaces.php:423
+msgid "Out Err Total"
+msgstr "Out Err Всего"
+
+#: mactrack_view_interfaces.php:428
+msgid "Out Disc Total"
+msgstr "Выходной диск Всего"
+
+#: mactrack_view_interfaces.php:436
+msgid "In Err (E/S)"
+msgstr "В Err (E/S)"
+
+#: mactrack_view_interfaces.php:441
+msgid "In Disc (D/S)"
+msgstr "На диске (D/S)"
+
+#: mactrack_view_interfaces.php:446
+msgid "UProto (UP/S)"
+msgstr "UProto (UP/S)"
+
+#: mactrack_view_interfaces.php:451
+msgid "Out Err (OE/S)"
+msgstr "Out Err (OE/S) (Выходной сигнал)"
+
+#: mactrack_view_interfaces.php:456
+msgid "Out Disc (OD/S)"
+msgstr "Выходной диск (OD/S)"
+
+#: mactrack_view_interfaces.php:470
+msgid "Last Change"
+msgstr "Последнее Изменение"
+
+#: mactrack_view_interfaces.php:475
+msgid "Last Scanned"
+msgstr "Последний отсканированный"
+
+#: mactrack_view_interfaces.php:510
+msgid "Filters"
+msgstr "Фильтры"
+
+#: mactrack_view_interfaces.php:514
+msgid "All Interfaces"
+msgstr "Все интерфейсы"
+
+#: mactrack_view_interfaces.php:515
+msgid "All Non-Ignored Interfaces"
+msgstr "Все неигнорируемые интерфейсы"
+
+#: mactrack_view_interfaces.php:516
+msgid "All Ignored Interfaces"
+msgstr "Все игнорируемые интерфейсы"
+
+#: mactrack_view_interfaces.php:517
+#, php-format
+msgid "High In/Out Utilization > %d &#37;"
+msgstr "Высокая степень использования входа/выхода > %d &#37;"
+
+#: mactrack_view_interfaces.php:518
+#, php-format
+msgid "High In Utilization > %d &#37;"
+msgstr "Высокая степень использования > %d &#37;"
+
+#: mactrack_view_interfaces.php:519
+#, php-format
+msgid "High Out Utilization > %d &#37;"
+msgstr "Высокая загрузка выходов > %d &#37;"
+
+#: mactrack_view_interfaces.php:520
+msgid "With Issues"
+msgstr "С проблемами"
+
+#: mactrack_view_interfaces.php:521
+msgid "Up Interfaces"
+msgstr "Вверх интерфейсы"
+
+#: mactrack_view_interfaces.php:522
+msgid "Up Interfaces No Alias"
+msgstr "Вверх интерфейсы Нет псевдонимов"
+
+#: mactrack_view_interfaces.php:523
+msgid "Errors Accumulating"
+msgstr "Ошибки Накопление ошибок"
+
+#: mactrack_view_interfaces.php:524
+msgid "Discards Accumulating"
+msgstr "Выбросы Накопление отходов"
+
+#: mactrack_view_interfaces.php:525
+msgid "Changed in Last Day"
+msgstr "Изменение в последний день"
+
+#: mactrack_view_interfaces.php:528
+msgid "Bandwidth"
+msgstr "Полоса пропускания"
+
+#: mactrack_view_interfaces.php:634
+msgid "Show Totals"
+msgstr "Показать итоги"
+
+#: mactrack_view_ips.php:30
+msgid "Device Tracking - Site IP Range Report View"
+msgstr "Отслеживание устройства - Отчет о диапазоне IP-адресов объекта"
+
+#: mactrack_view_ips.php:202
+msgid "IP Range"
+msgstr "Диапазон IP"
+
+#: mactrack_view_ips.php:206
+msgid "Current IP Addresses"
+msgstr "Текущие IP-адреса"
+
+#: mactrack_view_ips.php:211
+msgid "Current Date"
+msgstr "Текущая дата"
+
+#: mactrack_view_ips.php:216
+msgid "Maximum IP Addresses"
+msgstr "Максимальный IP-адрес"
+
+#: mactrack_view_ips.php:221
+msgid "Maximum Date"
+msgstr "Max Дата"
+
+#: mactrack_view_ips.php:229
+msgid "IP Address Ranges"
+msgstr "Диапазон IP-адресов"
+
+#: mactrack_view_ips.php:244 mactrack_view_sites.php:296
+#: mactrack_view_sites.php:396
+msgid "Edit Site"
+msgstr "Редактировать Обьект"
+
+#: mactrack_view_ips.php:262 mactrack_view_sites.php:306
+msgid "View IP Addresses"
+msgstr "Текущие IP-адреса"
+
+#: mactrack_view_ips.php:277
+msgid "No Device Tracking Site IP Ranges Found"
+msgstr "IP-адреса сайтов, отслеживающих местонахождение устройств, не обнаружено"
+
+#: mactrack_view_macs.php:30
+msgid "Device Tracking - MAC to IP Report View"
+msgstr "Отслеживание устройства - просмотр отчета от MAC-адреса до IP-адреса"
+
+#: mactrack_view_macs.php:33
+msgid "Authorize"
+msgstr "Авторизация"
+
+#: mactrack_view_macs.php:34
+msgid "Revoke"
+msgstr "Аннулировать"
+
+#: mactrack_view_macs.php:122
+#, php-format
+msgid "The following MAC Addresses Could not be revoked because they are members of Group Authorizations %s"
+msgstr "Следующие MAC-адреса не могут быть отозваны, поскольку они являются членами групповых авторизаций %s"
+
+#: mactrack_view_macs.php:163
+msgid "Click 'Continue' to Authorize the following MAC Addresses."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы авторизовать следующие MAC-адреса."
+
+#: mactrack_view_macs.php:170
+msgid "Click 'Continue' to Revoke the following MAC Addresses."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы отменить следующие MAC-адреса."
+
+#: mactrack_view_macs.php:177
+msgid "You must select at least one MAC Address."
+msgstr "Вы должны выбрать хотя бы один MAC-адрес."
+
+#: mactrack_view_macs.php:180
+msgid "You are not permitted to change Mac Authorizations."
+msgstr "Вы не имеете права изменять права доступа к Mac."
+
+#: mactrack_view_macs.php:248
+#, php-format
+msgid "Dev.:%s IP.:%s MAC.:%s PORT.:%s Count.: [%s]"
+msgstr "Dev.:%s IP...%s MAC..%s PORT..%s Count..: [%s]"
+
+#: mactrack_view_macs.php:260
+msgid "You must select at least one Row."
+msgstr "Вы должны выбрать хотя бы одну строку."
+
+#: mactrack_view_macs.php:263
+msgid "You are not permitted to delete rows."
+msgstr "Удаление строк запрещено."
+
+#: mactrack_view_macs.php:271
+msgid "Click 'Continue' to Delete the following rows from Aggregated table."
+msgstr "Нажмите кнопку \"Продолжить\", чтобы удалить следующие строки из агрегированной таблицы."
+
+#: mactrack_view_macs.php:707 mactrack_view_macs.php:788
+#: mactrack_view_macs.php:897 mactrack_view_macs.php:991
+#: mactrack_view_macs.php:1201
+msgid "Authorized"
+msgstr "Войти"
+
+#: mactrack_view_macs.php:725 mactrack_view_macs.php:915
+msgid "VLAN ID"
+msgstr "VLAN ID"
+
+#: mactrack_view_macs.php:730 mactrack_view_macs.php:920
+#: mactrack_view_macs.php:1132
+msgid "VLAN Name"
+msgstr "VLAN имя"
+
+#: mactrack_view_macs.php:749 mactrack_view_macs.php:954
+msgid "MAC Addresses"
+msgstr "MAC-адреса"
+
+#: mactrack_view_macs.php:790 mactrack_view_macs.php:993
+msgid "Not Authorized"
+msgstr "Войти"
+
+#: mactrack_view_macs.php:810
+msgid "You must choose a Site, Device or other search criteria."
+msgstr "Вы должны выбрать сайт, устройство или другие критерии поиска."
+
+#: mactrack_view_macs.php:812 mactrack_view_macs.php:1016
+msgid "No Device Tracking Port Results Found"
+msgstr "Результаты поиска порта отслеживания устройства отсутствуют"
+
+#: mactrack_view_macs.php:942
+msgid "Count"
+msgstr "Количество"
+
+#: mactrack_view_macs.php:1171
+msgid "Aggregated"
+msgstr "Агрегированный"
+
+#: mactrack_view_sites.php:30
+msgid "Device Tracking - Site Report View"
+msgstr "Отслеживание устройства - просмотр отчета по объекту"
+
+#: mactrack_view_sites.php:297
+msgid "Rescan Site"
+msgstr "Повторное сканирование устройства"
+
+#: mactrack_view_sites.php:302 mactrack_view_sites.php:401
+msgid "View Devices"
+msgstr "Устройства"
+
+#: mactrack_view_sites.php:304 mactrack_view_sites.php:402
+msgid "View IP Ranges"
+msgstr "Диапазоны IP-адресов"
+
+#: mactrack_view_sites.php:385
+msgid "Sites / Device Types"
+msgstr "Типы устройств"
+
+#: mactrack_view_sites.php:434
+msgid "Site Scan Results"
+msgstr "Результаты сканирования сайта"
+
+#: setup.php:244 setup.php:966 setup.php:967 setup.php:968 setup.php:969
+#: setup.php:970 setup.php:979 setup.php:981
+msgid "Device Tracking"
+msgstr "Отслеживание устройства"
+
+#: setup.php:248
+msgid "General Settings"
+msgstr "Общие Настройки"
+
+#: setup.php:252
+msgid "Scanning Frequency"
+msgstr "Частота сканирования"
+
+#: setup.php:253
+msgid "Choose when to collect MAC and IP Addresses and Interface statistics from your network devices."
+msgstr "Выберите, когда собирать статистику MAC-адресов и IP-адресов и интерфейсов с сетевых устройств."
+
+#: setup.php:259
+msgid "Concurrent Processes"
+msgstr "Количество Конкурирующих процессов"
+
+#: setup.php:260
+msgid "Specify how many devices will be polled simultaneously until all devices have been polled."
+msgstr "Укажите, сколько устройств будет опрашиваться одновременно, пока не будут опрашиваться все устройства."
+
+#: setup.php:267
+msgid "Scanner Max Runtime"
+msgstr "Максимальное время работы сканера"
+
+#: setup.php:268
+msgid "Specify the number of minutes a device scanning function will be allowed to run prior to the system assuming it has been completed.  This setting will correct for abended scanning jobs."
+msgstr "Укажите количество минут, в течение которых функция сканирования устройства может быть запущена до того, как система завершит сканирование при условии, что оно будет завершено.  Этот параметр корректируется для отмененных заданий сканирования."
+
+#: setup.php:275
+msgid "Start Time for Data Collection"
+msgstr "Время начала сбора данных"
+
+#: setup.php:276
+msgid "When would you like the first data collection to take place.  All future data collection times will be based upon this start time.  A good example would be 12:00AM."
+msgstr "Когда вы хотели бы провести первый сбор данных.  Все будущие времена сбора данных будут основываться на этом времени начала.  Хорошим примером может быть 12:00 утра."
+
+#: setup.php:283
+msgid "Database Maintenance Time"
+msgstr "Время обслуживания базы данных"
+
+#: setup.php:284
+msgid "When should old database records be removed from the database.  Please note that no access will be permitted to the port database while this action is taking place."
+msgstr "Когда следует удалять старые записи из базы данных.  Пожалуйста, обратите внимание, что доступ к базе данных портов не будет разрешен во время выполнения этой операции."
+
+#: setup.php:291
+msgid "Confirm Utilities Prompt"
+msgstr "Подтвердить запрос утилит"
+
+#: setup.php:292
+msgid "When using utilities, prompt for verification"
+msgstr "При использовании утилит запрашивать проверку"
+
+#: setup.php:297
+msgid "Data Retention"
+msgstr "Хранение данных"
+
+#: setup.php:298
+msgid "How long should port MAC details be retained in the database."
+msgstr "Как долго следует сохранять в базе данных данные MAC-адреса порта."
+
+#: setup.php:304
+msgid "Data Retention IPs"
+msgstr "Хранение данных"
+
+#: setup.php:305
+msgid "How long should discovered IPs details be retained in the database."
+msgstr "Как долго следует сохранять в базе данных данные MAC-адреса порта."
+
+#: setup.php:311
+msgid "Switch Level Ignore Ports Delimiter"
+msgstr "Уровень переключения Игнорировать порты Делимитатор портов"
+
+#: setup.php:312
+msgid "What delimiter should Device Tracking use when parsing the Ignore Ports string for each switch."
+msgstr "Какой разделитель следует использовать при разборе строки \"Игнорировать порты\" для каждого коммутатора."
+
+#: setup.php:316
+msgid "Auto Detect"
+msgstr "Автоопределение"
+
+#: setup.php:317 setup.php:327
+msgid "Colon [:]"
+msgstr "Двоеточие [:]"
+
+#: setup.php:318
+msgid "Pipe [|]"
+msgstr "Труба [|]"
+
+#: setup.php:319
+msgid "Space [ ]"
+msgstr "Пространство [ ]"
+
+#: setup.php:323
+msgid "Mac Address Delimiter"
+msgstr "Разделитель адресов Mac"
+
+#: setup.php:324
+msgid "How should each octet of the MAC address be delimited."
+msgstr "Как должен быть ограничен каждый октет MAC-адреса."
+
+#: setup.php:327
+msgid "Dash [-]"
+msgstr "Тире [-]"
+
+#: setup.php:331 setup.php:1316
+msgid "Ports to Ignore"
+msgstr "Игнорировать порты"
+
+#: setup.php:332
+msgid "Provide a regular expression of ifNames or ifDescriptions of ports to ignore in the interface list.  For example, (Vlan|Loopback|Null)."
+msgstr "Обеспечьте регулярное выражение ifNames или ifDescriptions портов, которые следует игнорировать в списке интерфейсов.  Например, (Vlan|Loopback|Null)."
+
+#: setup.php:339
+msgid "Bandwidth Usage Threshold"
+msgstr "Порог использования полосы пропускания"
+
+#: setup.php:340
+msgid "When reviewing network interface statistics, what bandwidth threshold do you want to view by default."
+msgstr "При просмотре статистики сетевого интерфейса, какой порог полосы пропускания вы хотите просмотреть по умолчанию."
+
+#: setup.php:345 setup.php:346 setup.php:347 setup.php:348 setup.php:349
+#: setup.php:350 setup.php:351 setup.php:352 setup.php:353
+#, php-format
+msgid "%d Percent"
+msgstr "%d Проценты"
+
+#: setup.php:357
+msgid "DNS Settings"
+msgstr "Параметры DNS"
+
+#: setup.php:361
+msgid "Perform Reverse DNS Name Resolution"
+msgstr "Выполнить Обратное разрешение DNS имен"
+
+#: setup.php:362
+msgid "Should Device Tracking perform reverse DNS lookup of the IP addresses associated with ports. CAUTION: If DNS is not properly setup, this will slow scan time significantly."
+msgstr "Если Device Tracking выполнит обратный DNS поиск IP-адресов, связанных с портами. ВНИМАНИЕ: Неправильная настройка DNS приводит к значительному замедлению времени сканирования."
+
+#: setup.php:367
+msgid "Primary DNS IP Address"
+msgstr "IP-адрес первичного DNS-адреса"
+
+#: setup.php:368
+msgid "Enter the primary DNS IP Address to utilize for reverse lookups."
+msgstr "Введите первичный IP-адрес DNS, который будет использоваться для обратного поиска."
+
+#: setup.php:375
+msgid "Secondary DNS IP Address"
+msgstr "Вторичный DNS IP-адрес"
+
+#: setup.php:376
+msgid "Enter the secondary DNS IP Address to utilize for reverse lookups."
+msgstr "Введите вторичный IP-адрес DNS, который будет использоваться для обратного поиска."
+
+#: setup.php:383
+msgid "DNS Timeout"
+msgstr "Таймаут DNS"
+
+#: setup.php:384
+msgid "Please enter the DNS timeout in milliseconds.  Device Tracking uses a PHP based DNS resolver."
+msgstr "Пожалуйста, введите время ожидания DNS в миллисекундах.  Отслеживание устройства использует DNS преобразователь на базе PHP."
+
+#: setup.php:391
+msgid "DNS Prime Interval"
+msgstr "Основной интервал DNS"
+
+#: setup.php:392
+msgid "How often, in seconds do Device Tracking scanning IP's need to be resolved to MAC addresses for DNS resolution.  Using a larger number when you have several thousand devices will increase performance."
+msgstr "Как часто в считанные секунды необходимо преобразовывать сканирующие IP-адреса устройств в MAC-адреса для разрешения DNS.  Использование большего числа при наличии нескольких тысяч устройств увеличит производительность."
+
+#: setup.php:399
+msgid "Notification Settings"
+msgstr "Настройки уведомлений"
+
+#: setup.php:403
+msgid "Source Address"
+msgstr "Исходный адрес"
+
+#: setup.php:404
+msgid "The source Email address for Device Tracking Emails."
+msgstr "Источник Адрес электронной почты для отслеживания устройств электронной почты."
+
+#: setup.php:411
+msgid "Source Email Name"
+msgstr "Имя источника Имя электронной почты"
+
+#: setup.php:412
+msgid "The Source Email name for Device Tracking Emails."
+msgstr "Имя исходной электронной почты для отслеживания устройств электронной почты."
+
+#: setup.php:414
+msgid "MACTrack Administrator"
+msgstr "Администратор MACTrack"
+
+#: setup.php:419 setup.php:1504
+msgid "MacWatch Default Body"
+msgstr "Корпус MacWatch по умолчанию"
+
+#: setup.php:420 setup.php:1505
+msgid "The Email body preset for Device Tracking MacWatch Emails.  The body can contain any valid html tags.  It also supports replacement tags that will be processed when sending an Email.  Valid tags include <IP>, <MAC>, <TICKET>, <SITENAME>, <DEVICEIP>, <PORTNAME>, <PORTNUMBER>, <DEVICENAME>."
+msgstr "Предустановленное тело электронной почты для функции отслеживания устройств электронной почты MacWatch.  Тело может содержать любые допустимые html-теги.  Он также поддерживает замену тегов, которые будут обрабатываться при отправке сообщения электронной почты.  Действительные теги включают <IP>, <MAC>, <TICKET>, <SITENAME>, <DEVICEIP>, <PORTNAME>, <PORTNUMBER>, <DEVICENAME>."
+
+#: setup.php:424 setup.php:1509
+msgid "Mac Address <MAC> found at IP Address <IP> for Ticket Number: <TICKET>.<br>The device is located at<br>Site: <SITENAME>, Device <DEVICENAME>, IP <DEVICEIP>, Port <PORTNUMBER>, and Port Name <PORTNAME>"
+msgstr "Mac Address <MAC> находится по IP-адресу <IP> для номера билета: <TICKET>.<br>Устройство расположено на <br>Site: <SITENAME>, устройство <DEVICENAME>, IP-адрес <DEVICEIP>, порт <PORTNUMBER> и имя порта <PORTNAME>."
+
+#: setup.php:431
+msgid "MacAuth Report Email Addresses"
+msgstr "Адреса электронной почты MacAuth Report Email"
+
+#: setup.php:432
+msgid "A comma delimited list of users to receive the MacAuth Email notifications."
+msgstr "Список пользователей, разделенный запятыми для получения уведомлений по электронной почте MacAuth Email."
+
+#: setup.php:441
+msgid "MacAuth Report Frequency"
+msgstr "Периодичность отчета МакАута"
+
+#: setup.php:442
+msgid "How often will the MacAuth Reports be Emailed."
+msgstr "Как часто будут отправляться отчеты MacAuth по электронной почте."
+
+#: setup.php:448
+msgid "Device Tracking ArpWatch Settings"
+msgstr "Настройки ArpWatch отслеживания устройства"
+
+#: setup.php:452
+msgid "Enable ArpWatch"
+msgstr "Включить ArpWatch"
+
+#: setup.php:453
+msgid "Should Device Tracking also use ArpWatch data to supplement Mac to IP/DNS resolution?"
+msgstr "Должно ли отслеживание устройств также использовать данные ArpWatch для дополнения Mac к разрешению IP/DNS?"
+
+#: setup.php:458
+msgid "ArpWatch Database Path"
+msgstr "Путь к базе данных ArpWatch"
+
+#: setup.php:459
+msgid "The location of the ArpWatch Database file on the Cacti server."
+msgstr "Расположение файла базы данных ArpWatch на сервере Cacti."
+
+#: setup.php:466
+msgid "SNMP Presets"
+msgstr "Предустановки SNMP"
+
+#: setup.php:470
+msgid "Update Policy for SNMP Options"
+msgstr "Обновление политики для опций SNMP"
+
+#: setup.php:471
+msgid "Policy for synchronization of SNMP Options between Cacti devices and Device Tracking Devices."
+msgstr "Политика синхронизации опций SNMP между устройствами Cacti и устройствами отслеживания устройств."
+
+#: setup.php:478
+msgid "Default SNMP version for all new hosts."
+msgstr "Версия SNMP по умолчанию для всех новых хостов."
+
+#: setup.php:485
+msgid "Default SNMP read community for all new hosts."
+msgstr "Сообщество чтения SNMP по умолчанию для всех новых хостов."
+
+#: setup.php:492
+msgid "Communities"
+msgstr "Районы"
+
+#: setup.php:493
+msgid "Fill in the list of available SNMP read strings to test for this device. Each read string must be separated by a colon ':'.  These read strings will be tested sequentially if the primary read string is invalid."
+msgstr "Заполните список доступных строк чтения SNMP для проверки данного устройства. Каждая читаемая строка должна быть разделена двоеточием ':''.  Эти считывающие строки будут проверяться последовательно, если первичная считывающая строка недействительна."
+
+#: setup.php:500 setup.php:1151
+msgid "The UDP/TCP Port to poll the SNMP agent on."
+msgstr "Порт UDP/TCP для опроса агента SNMP."
+
+#: setup.php:508
+msgid "Default SNMP timeout in milli-seconds."
+msgstr "Таймаут SNMP по умолчанию в миллисекундах."
+
+#: setup.php:516
+msgid "The number times the SNMP poller will attempt to reach the host before failing."
+msgstr "Количество попыток SNMP опроса связаться с компьютером перед неудачей."
+
+#: setup.php:529
+msgid "snmpbulkwalk Binary Path"
+msgstr "оптовая пешеходная тропа Двоичный Двоичный Путь"
+
+#: setup.php:530
+msgid "The path to your snmpbulkwalk binary."
+msgstr "Путь к твоему бинарному файлу Snmp Bulkwalk."
+
+#: setup.php:538
+msgid "MacTrack Settings"
+msgstr "Настройки SNMP"
+
+#: setup.php:543
+msgid "Default Tab"
+msgstr "Вкладка По Умолчанию"
+
+#: setup.php:544
+msgid "Which MacTrack tab would you want to be your Default tab every time you goto the MacTrack second."
+msgstr "Какую вкладку MacTrack вы хотите, чтобы она была вкладкой по умолчанию каждый раз, когда вы переходите на второй MacTrack."
+
+#: setup.php:550
+msgid "IP Addresses"
+msgstr "IP адреса"
+
+#: setup.php:551
+msgid "Mac Addresses"
+msgstr "MAC-адрес"
+
+#: setup.php:553
+msgid "dot1x Deta"
+msgstr "dot1x Deta"
+
+#: setup.php:564
+msgid "Device Tracking Devices"
+msgstr "Устройства слежения за устройствами"
+
+#: setup.php:571 setup.php:606 setup.php:613 setup.php:627 setup.php:655
+#: setup.php:676 setup.php:697
+msgid "(Edit)"
+msgstr "(Редактировать)"
+
+#: setup.php:578 setup.php:634
+msgid "(Import)"
+msgstr "Импорт"
+
+#: setup.php:620
+msgid "Device Tracking Device Types"
+msgstr "Типы устройств слежения за устройствами"
+
+#: setup.php:648
+msgid "Device Tracking Sites"
+msgstr "Сайты слежения за устройствами"
+
+#: setup.php:669
+msgid "Mac Address Tracking Utility"
+msgstr "Утилита отслеживания Mac-адресов"
+
+#: setup.php:690
+msgid "Mac Address Authorization Utility"
+msgstr "Утилита авторизации Mac Address Authorization Utility"
+
+#: setup.php:711
+msgid "Device Tracking Vendor Macs"
+msgstr "Отслеживание устройств на компьютерах Mac поставщиков"
+
+#: setup.php:718
+msgid "Device Tracking View Macs"
+msgstr "Вид слежения за устройствами Macs"
+
+#: setup.php:732
+msgid "Device Tracking Dot1x View"
+msgstr "Отслеживание устройства Dot1x View"
+
+#: setup.php:739
+msgid "Device Tracking IP Address Viewer"
+msgstr "Средство просмотра IP-адресов для отслеживания устройств"
+
+#: setup.php:746
+msgid "Device Tracking View Interfaces"
+msgstr "Интерфейсы прослеживания устройства"
+
+#: setup.php:753
+msgid "Device Tracking View Sites"
+msgstr "Сайты просмотра отслеживания устройства"
+
+#: setup.php:760
+msgid "Device Tracking View IP Ranges"
+msgstr "Вид слежения за устройством Диапазон IP-адресов"
+
+#: setup.php:767
+msgid "Device Tracking View Devices"
+msgstr "Отслеживание устройств Устройства прослеживания устройств"
+
+#: setup.php:774
+msgid "Device Tracking Utilities"
+msgstr "Утилиты слежения за устройствами"
+
+#: setup.php:795
+msgid "Truncate Port Results Table"
+msgstr "Усечение таблицы результатов портов"
+
+#: setup.php:802
+msgid "Truncate Aggregated Port Results Table"
+msgstr "Таблица результатов усечения агрегированных портов"
+
+#: setup.php:809
+msgid "Truncate and Re-create Aggregated Port Results Table"
+msgstr "Усечение и повторное создание агрегированной таблицы результатов порта"
+
+#: setup.php:823
+msgid "Refresh/Update Vendor MAC Database from IEEE"
+msgstr "Обновление/обновление базы данных MAC-адресов поставщиков из IEEE"
+
+#: setup.php:830 setup.php:837
+msgid "Device Tracking Graph Viewer"
+msgstr "Средство просмотра графиков отслеживания устройств"
+
+#: setup.php:857 setup.php:859
+msgid "MacTrack"
+msgstr "MacTrack"
+
+#: setup.php:876 setup.php:877 setup.php:878 setup.php:879
+#, php-format
+msgid "%d Seconds"
+msgstr "%d секунд"
+
+#: setup.php:880
+#, php-format
+msgid "%d Minute"
+msgstr "%d Минута"
+
+#: setup.php:892
+msgid "Matches"
+msgstr "Совпадения"
+
+#: setup.php:893
+msgid "Contains"
+msgstr "Содержит"
+
+#: setup.php:894
+msgid "Begins With"
+msgstr "начинается с"
+
+#: setup.php:895
+msgid "Does Not Contain"
+msgstr "не содержит"
+
+#: setup.php:896
+msgid "Does Not Begin With"
+msgstr "не начинается с"
+
+#: setup.php:897
+msgid "Is Null"
+msgstr "Нуль"
+
+#: setup.php:898
+msgid "Is Not Null"
+msgstr "Не нуль."
+
+#: setup.php:903
+msgid "Half"
+msgstr "Половина"
+
+#: setup.php:904
+msgid "Full"
+msgstr "Полный"
+
+#: setup.php:909
+msgid "Sync Cacti Device to Device Tracking Device"
+msgstr "Синхронизация устройства Cacti с устройством слежения за устройством"
+
+#: setup.php:910
+msgid "Sync Device Tracking Device to Cacti Device"
+msgstr "Синхронизация устройства слежения за устройством с устройством Cacti Device"
+
+#: setup.php:928 setup.php:929 setup.php:930 setup.php:931
+#, php-format
+msgid "Every %d Minutes"
+msgstr "Каждые %d Минуты"
+
+#: setup.php:932
+#, php-format
+msgid "Every %d Hour"
+msgstr "Каждые %d часа"
+
+#: setup.php:933 setup.php:934 setup.php:935 setup.php:936 setup.php:956
+#: setup.php:1532 setup.php:1533
+#, php-format
+msgid "Every %d Hours"
+msgstr "Каждые %d часов"
+
+#: setup.php:937 setup.php:957 setup.php:1534
+msgid "Every Day"
+msgstr "Каждый день"
+
+#: setup.php:946
+#, php-format
+msgid "%d Month"
+msgstr "%d Месяц"
+
+#: setup.php:947 setup.php:948 setup.php:949
+#, php-format
+msgid "%d Months"
+msgstr "%d Месяца"
+
+#: setup.php:950
+#, php-format
+msgid "%d Year"
+msgstr "%d Год"
+
+#: setup.php:955
+msgid "On Scan Completion"
+msgstr "По завершении сканирования"
+
+#: setup.php:958
+#, php-format
+msgid "Every %d Days"
+msgstr "Каждый %d день"
+
+#: setup.php:959
+msgid "Every Week"
+msgstr "Каждую неделю"
+
+#: setup.php:965
+msgid "Management"
+msgstr "Управление"
+
+#: setup.php:968 setup.php:1327 setup.php:1331
+msgid "SNMP Options"
+msgstr "Параметры SNMP"
+
+#: setup.php:971
+msgid "Mac Watch"
+msgstr "Mac Watch"
+
+#: setup.php:971 setup.php:972 setup.php:973 setup.php:983
+msgid "Tracking Tools"
+msgstr "Инструменты отслеживания"
+
+#: setup.php:972
+msgid "Mac Authorizations"
+msgstr "Авторизации Mac"
+
+#: setup.php:973
+msgid "Tracking Utilities"
+msgstr "Коммунальные предприятия слежения"
+
+#: setup.php:996
+msgid "Device Scanning Function Options"
+msgstr "Параметры функции сканирования устройства"
+
+#: setup.php:1001
+msgid "Give this device type a meaningful description."
+msgstr "Дайте этому типу устройства значимое описание."
+
+#: setup.php:1008
+msgid "Fill in the name for the vendor of this device type."
+msgstr "Введите имя производителя данного типа устройства."
+
+#: setup.php:1015
+msgid "Choose the type of device."
+msgstr "Выберите тип устройства."
+
+#: setup.php:1022
+msgid "System Description Match"
+msgstr "Соответствие описания системы"
+
+#: setup.php:1023 setup.php:1030
+msgid "Provide key information to help Device Tracking detect the type of device.  The wildcard character is the '&#42;' sign."
+msgstr "Предоставьте ключевую информацию, чтобы помочь Отслеживанию устройства обнаружить тип устройства.  Символ подстановки - это знак '%'."
+
+#: setup.php:1029
+msgid "Vendor SNMP Object ID Match"
+msgstr "Соответствие идентификатора объекта SNMP поставщика"
+
+#: setup.php:1036
+msgid "MAC Address Scanning Function"
+msgstr "Функция сканирования MAC-адресов"
+
+#: setup.php:1037
+msgid "The Device Tracking scanning function to call in order to obtain and store port details.  The function name is all that is required.  The following four parameters are assumed and will always be appended: 'my_function($site, &$device, $lowport, $highport)'.  There is no function required for a pure router."
+msgstr "Функция сканирования \"Отслеживание устройства\" для получения и сохранения сведений о портах.  Имя функции - это все, что требуется.  Предполагаются и всегда будут добавляться следующие четыре параметра: \"my_function($site, &$device, $lowport, $highport)\".  Для чистого маршрутизатора не требуется никаких функций."
+
+#: setup.php:1045
+msgid "IP Address Scanning Function"
+msgstr "Функция сканирования IP-адресов"
+
+#: setup.php:1046
+msgid "The Device Tracking scanning function specific to Layer3 devices that track IP Addresses."
+msgstr "Функция сканирования Отслеживание устройств, предназначенная для устройств уровня 3, отслеживающих IP-адреса."
+
+#: setup.php:1054
+msgid "802.1x Scanning Function"
+msgstr "802.1x Функция сканирования"
+
+#: setup.php:1055
+msgid "The Device Tracking scanning function specific to Switches with dot1x enabled."
+msgstr "Функция сканирования Отслеживание устройства, характерная для коммутаторов с разрешением dot1x."
+
+#: setup.php:1063
+msgid "Serial Number Base OID"
+msgstr "Базовый OID серийный номер"
+
+#: setup.php:1064
+msgid "The SNMP OID used to obtain this device types serial number to be stored in the Device Tracking Asset Information table."
+msgstr "Идентификатор SNMP OID используется для получения серийных номеров этих типов устройств, которые будут сохранены в таблице \"Информация об отслеживании активов устройства\"."
+
+#: setup.php:1071
+msgid "Serial Number Collection Method"
+msgstr "Метод сбора серийных номеров"
+
+#: setup.php:1072
+msgid "How is the serial number collected for this OID.  If 'SNMP Walk', we assume multiple serial numbers.  If 'Get', it will be only one.."
+msgstr "Как серийный номер, собранный для этого OID.  Если 'SNMP Walk', мы предполагаем несколько серийных номеров.  Если \"Получить\", то это будет только один..."
+
+#: setup.php:1075
+msgid "SNMP Get"
+msgstr "SNMP Получить"
+
+#: setup.php:1075
+msgid "SNMP Walk"
+msgstr "SNMP Walk"
+
+#: setup.php:1079
+msgid "Low User Port Number"
+msgstr "Низкий номер порта пользователя"
+
+#: setup.php:1080 setup.php:1089
+msgid "Provide the low user port number on this switch.  Leave 0 to allow the system to calculate it."
+msgstr "Укажите низкий номер пользовательского порта на этом коммутаторе.  Оставьте 0, чтобы система могла рассчитать его."
+
+#: setup.php:1088
+msgid "High User Port Number"
+msgstr "Высокий номер порта пользователя"
+
+#: setup.php:1098
+msgid "Disabled device type is not used."
+msgstr "Отключенный тип устройства не используется."
+
+#: setup.php:1121
+msgid "Fill in the name of this SNMP option set."
+msgstr "Введите имя этого набора опций SNMP."
+
+#: setup.php:1133
+msgid "SNMP Version"
+msgstr "Версия SNMP"
+
+#: setup.php:1134
+msgid "Choose the SNMP version for this host."
+msgstr "Выберите версию SNMP для этого хоста."
+
+#: setup.php:1141
+msgid "SNMP Community String"
+msgstr "Строка сообщества SNMP"
+
+#: setup.php:1142
+msgid "Fill in the SNMP read community for this device."
+msgstr "Заполните сообщество чтения SNMP для данного устройства."
+
+#: setup.php:1150
+msgid "SNMP Port"
+msgstr "Порт SNMP"
+
+#: setup.php:1159
+msgid "SNMP Timeout"
+msgstr "Таймаут SNMP"
+
+#: setup.php:1160
+msgid "The maximum number of milliseconds Cacti will wait for an SNMP response (does not work with php-snmp support)."
+msgstr "Максимальное количество миллисекунд Cacti будет ждать ответа SNMP (не работает с поддержкой php-snmp)."
+
+#: setup.php:1168
+msgid "SNMP Retries"
+msgstr "SNMP Retries"
+
+#: setup.php:1169
+msgid "The maximum number of attempts to reach a device via an SNMP readstring prior to giving up."
+msgstr "Максимальное количество попыток связаться с устройством через считывающую строку SNMP перед отказом."
+
+#: setup.php:1177
+msgid "Maximum OID's Per Get Request"
+msgstr "Максимальное количество OID на каждый полученный запрос"
+
+#: setup.php:1178
+msgid "Specified the number of OID's that can be obtained in a single SNMP Get request."
+msgstr "Указано количество OID, которое может быть получено в одном запросе на получение SNMP Get."
+
+#: setup.php:1186
+msgid "SNMP Username (v3)"
+msgstr "SNMP Имя Пользователя (v3)"
+
+#: setup.php:1187
+msgid "SNMP v3 username for this device."
+msgstr "Имя пользователя SNMP v3 для данного устройства."
+
+#: setup.php:1195
+msgid "SNMP Password (v3)"
+msgstr "SNMP Пароль (v3)"
+
+#: setup.php:1196
+msgid "SNMP v3 password for this device."
+msgstr "Пароль SNMP v3 для данного устройства."
+
+#: setup.php:1204
+msgid "SNMP Auth Protocol (v3)"
+msgstr "Автоматический протокол SNMP (v3)"
+
+#: setup.php:1205
+msgid "Choose the SNMPv3 Authorization Protocol."
+msgstr "Выберите Протокол авторизации SNMPv3."
+
+#: setup.php:1212
+msgid "SNMP Privacy Passphrase (v3)"
+msgstr "Парольная фраза конфиденциальности SNMP (v3)"
+
+#: setup.php:1213
+msgid "Choose the SNMPv3 Privacy Passphrase."
+msgstr "Выберите Парольную фразу конфиденциальности SNMPv3."
+
+#: setup.php:1221
+msgid "SNMP Privacy Protocol (v3)"
+msgstr "Протокол конфиденциальности SNMP (v3)"
+
+#: setup.php:1222
+msgid "Choose the SNMPv3 Privacy Protocol."
+msgstr "Выберите протокол конфиденциальности SNMPv3."
+
+#: setup.php:1229
+msgid "SNMP Context (v3)"
+msgstr "Контекст SNMP (v3)"
+
+#: setup.php:1230
+msgid "Enter the SNMP v3 Context to use for this device."
+msgstr "Введите SNMP v3 Контекст, используемый для данного устройства."
+
+#: setup.php:1238
+msgid "SNMP Engine ID (v3)"
+msgstr "ID двигателя SNMP (v3)"
+
+#: setup.php:1239
+msgid "Enter the SNMP v3 Engine ID to use for this device."
+msgstr "Введите идентификатор SNMP v3 Engine ID, который будет использоваться для данного устройства."
+
+#: setup.php:1251
+msgid "General Device Settings"
+msgstr "Общие настройки устройства"
+
+#: setup.php:1256
+msgid "Give this device a meaningful name."
+msgstr "Дайте этому устройству значимое имя."
+
+#: setup.php:1263
+msgid "Fill in the fully qualified hostname for this device."
+msgstr "Введите полное имя хоста для данного устройства."
+
+#: setup.php:1268
+msgid "Related Cacti Host"
+msgstr "Похожий кактусы Хозяин"
+
+#: setup.php:1269
+msgid "Given Device Tracking Host is connected to this Cacti Host."
+msgstr "Данный узел слежения за устройствами подключен к этому узлу кактусов."
+
+#: setup.php:1278
+msgid "Scan Type"
+msgstr "Тип сканирования"
+
+#: setup.php:1279
+msgid "Choose the scan type you wish to perform on this device."
+msgstr "Выберите тип сканирования, которое необходимо выполнить на данном устройстве."
+
+#: setup.php:1287
+msgid "Choose the site to associate with this device."
+msgstr "Выберите сайт, который будет ассоциироваться с данным устройством."
+
+#: setup.php:1294
+msgid "Device Notes"
+msgstr "Примечания к устройству"
+
+#: setup.php:1295
+msgid "This field value is useful to save general information about a specific device."
+msgstr "Это значение поля полезно для сохранения общей информации о конкретном устройстве."
+
+#: setup.php:1304
+msgid "Disable Device"
+msgstr "Отключить устройство"
+
+#: setup.php:1305
+msgid "Check this box to disable all checks for this host."
+msgstr "Установите этот флажок, чтобы отключить все галочки для этого хоста."
+
+#: setup.php:1312
+msgid "Switch/Hub, Switch/Router Settings"
+msgstr "Переключатель/хаб, переключатель/маршрутизатор Настройки параметров"
+
+#: setup.php:1317
+msgid "Provide a list of ports on a specific switch/hub whose MAC results should be ignored.  Ports such as link/trunk ports that can not be distinguished from other user ports are examples.  Each port number must be separated by a colon, pipe, or a space ':', '|', ' '.  For example, 'Fa0/1: Fa1/23' or 'Fa0/1 Fa1/23' would be acceptable for some manufacturers switch types."
+msgstr "Предоставьте список портов на определенном коммутаторе/хабе, результаты MAC-адреса которых следует игнорировать.  Примерами могут служить такие порты, как канал/магистральные порты, которые не отличаются от других пользовательских портов.  Каждый номер порта должен быть разделен двоеточием, трубкой или пробелом ':', '|', ' '.  Например, \"Fa0/1: Fa1/23\" или \"Fa0/1 Fa1/23\" приемлемы для некоторых производителей коммутаторов."
+
+#: setup.php:1332
+msgid "You can use specific SNMP settings or select SNMP set. In the second case, mactrack tries to find correct settings from SNMP set"
+msgstr "Вы можете использовать определенные настройки SNMP или выбрать SNMP Set. Во втором случае mactrack пытается найти правильные настройки из набора SNMP"
+
+#: setup.php:1339
+msgid "Read Strings"
+msgstr "Читать строки"
+
+#: setup.php:1340
+msgid "<strong>DEPRECATED:</strong> SNMP community strings"
+msgstr "<strong>DEPRECATED:</strong> Строки сообщества SNMP"
+
+#: setup.php:1345
+msgid "Specific SNMP Settings"
+msgstr "Специальные настройки SNMP"
+
+#: setup.php:1354
+msgid "Connectivity Options"
+msgstr "Варианты подключения"
+
+#: setup.php:1358
+msgid "Terminal Type"
+msgstr "Тип терминала"
+
+#: setup.php:1359
+msgid "Choose the terminal type that you use to connect to this device."
+msgstr "Выберите тип терминала, который вы используете для подключения к данному устройству."
+
+#: setup.php:1364
+msgid "Telnet"
+msgstr "Telnet"
+
+#: setup.php:1365
+msgid "SSH"
+msgstr "SSH"
+
+#: setup.php:1366
+msgid "HTTP"
+msgstr "HTTP"
+
+#: setup.php:1367
+msgid "HTTPS"
+msgstr "HTTPS"
+
+#: setup.php:1371
+msgid "User Name"
+msgstr "Имя Пользователя"
+
+#: setup.php:1372
+msgid "The user name to be used for your custom authentication method.  Examples include SSH, RSH, HTML, etc."
+msgstr "Имя пользователя, которое будет использоваться для вашего пользовательского метода аутентификации.  Примеры включают SSH, RSH, HTML и т.д."
+
+#: setup.php:1380
+msgid "Password"
+msgstr "Пароль"
+
+#: setup.php:1381
+msgid "The password to be used for your custom authentication."
+msgstr "Пароль, который будет использоваться для вашей пользовательской аутентификации."
+
+#: setup.php:1389
+msgid "Private Key Path"
+msgstr "Путь к закрытому ключу"
+
+#: setup.php:1390
+msgid "The path to the private key used for SSH authentication."
+msgstr "Путь к закрытому ключу, используемому для аутентификации SSH."
+
+#: setup.php:1414
+msgid "Sequence"
+msgstr "*Sequence* (секвенция)"
+
+#: setup.php:1415
+msgid "Sequence of Item."
+msgstr "Последовательность пунктов."
+
+#: setup.php:1423
+msgid "General Site Settings"
+msgstr "Общие настройки сайта"
+
+#: setup.php:1428
+msgid "Please enter a reasonable name for this site."
+msgstr "Пожалуйста, введите разумное название для этого сайта."
+
+#: setup.php:1435
+msgid "Primary Customer Contact"
+msgstr "Контакт с основным клиентом"
+
+#: setup.php:1436
+msgid "The principal customer contact name and number for this site."
+msgstr "Имя основного заказчика и номер телефона для связи с данным сайтом."
+
+#: setup.php:1443
+msgid "NetOps Contact"
+msgstr "NetOps Contact"
+
+#: setup.php:1444
+msgid "Please principal network support contact name and number for this site."
+msgstr "Пожалуйста, укажите имя и номер основного контактного лица службы поддержки сети для данного сайта."
+
+#: setup.php:1451
+msgid "Facilities Contact"
+msgstr "Объекты Контакт"
+
+#: setup.php:1452
+msgid "Please principal facilities/security contact name and number for this site."
+msgstr "Пожалуйста, укажите основные объекты/название и номер контакта по безопасности для этого сайта."
+
+#: setup.php:1459
+msgid "Site Information"
+msgstr "Данные Узла"
+
+#: setup.php:1463
+msgid "Provide any site-specific information, in free form, that allows you to better manage this location."
+msgstr "Предоставляйте любую информацию, относящуюся к конкретному сайту, в свободной форме, что позволяет вам лучше управлять этим местоположением."
+
+#: setup.php:1485
+msgid "General Mac Address Tracking Settings"
+msgstr "Общие настройки отслеживания Mac-адресов"
+
+#: setup.php:1490
+msgid "Please enter the MAC Address to be watched for."
+msgstr "Пожалуйста, введите MAC-адрес для просмотра."
+
+#: setup.php:1497
+msgid "MAC Tracking Name/Email Subject"
+msgstr "MAC Отслеживание MAC Имя пользователя/тема электронной почты"
+
+#: setup.php:1498
+msgid "Please enter a reasonable name for this MAC Tracking entry.  This information will be in the subject line of your Email"
+msgstr "Пожалуйста, введите разумное имя для этой записи отслеживания MAC-адресов.  Эта информация будет отображаться в строке \"Тема письма\"."
+
+#: setup.php:1517
+msgid "Ticket number for cross referencing with your corporate help desk system(s)."
+msgstr "Номер билета для перекрестных ссылок в вашей корпоративной справочной службе."
+
+#: setup.php:1524
+msgid "Notification Schedule"
+msgstr "График уведомлений"
+
+#: setup.php:1525
+msgid "Choose how often an Email should be generated for this Mac Watch item."
+msgstr "Выберите периодичность генерации сообщения электронной почты для данного элемента Mac Watch."
+
+#: setup.php:1529
+msgid "First Occurrence Only"
+msgstr "Только первое появление"
+
+#: setup.php:1530
+msgid "All Occurrences"
+msgstr "Все случаи"
+
+#: setup.php:1531
+msgid "Every Hour"
+msgstr "Каждый час"
+
+#: setup.php:1538
+msgid "Email Addresses"
+msgstr "Адрес электронной почты"
+
+#: setup.php:1539
+msgid "Enter a semicolon separated of Email addresses that will be notified where this MAC address is."
+msgstr "Введите точку с запятой, разделенную точкой с запятой, адреса электронной почты, которые будут уведомлены о том, где находится этот MAC-адрес."
+
+#: setup.php:1562
+msgid "General Mac Address Authorization Settings"
+msgstr "Общие настройки авторизации для Mac-адресов"
+
+#: setup.php:1566
+msgid "MAC Address Match"
+msgstr "Соответствие MAC-адресов"
+
+#: setup.php:1567
+msgid "Please enter the MAC Address or Mac Address Match string to be automatically authorized.  If you wish to authorize a group of MAC Addresses, you can use the wildcard character of '&#37;' anywhere in the MAC Address."
+msgstr "Введите MAC-адрес или строку соответствия Mac-адреса для автоматической авторизации.  Если вы хотите авторизовать группу MAC адресов, вы можете использовать спецсимвол '%' в любом месте MAC адреса."
+
+#: setup.php:1576
+msgid "Please add a reason for this entry."
+msgstr "Пожалуйста, добавьте причину для этой записи."
